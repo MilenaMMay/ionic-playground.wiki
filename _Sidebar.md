@@ -12,7 +12,7 @@ Einleitung: [[Home]]<br>
 [[Arbeitsmethodik (Kanban)]]<br>
 <br>
 **Cheat Sheets (Schummel-Zettel)**<br>
-[[Kommandozeilen-Befehle]]
+[[Kommandozeilen-Befehle]]<br>
 [[HTML]]<br>
 [[CSS]]<br>
 [[Javascript]]<br>
