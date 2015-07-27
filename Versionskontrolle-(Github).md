@@ -32,7 +32,7 @@ Die README ist das "Deckblatt" eines Projekts und wird angezeigt, wenn man in Gi
 
 Nachdem Du das Projekt erstellt hast, siehst Du in Github die "SSH clone URL". Diese kopierst Du in die Zwischenablage.
 
-Wechsele nun in Dein _Terminal_ und mit `cd [Ordnername]` (_change directory_, Verzeichnis wechseln) in das Verzeichnis, in dem Du Dein Projekt auf Deinem PC speichern möchtest. Am besten Du erstellst dafür einen Ordner, der in Zukunft nur App-Projekte enthalten soll. Viele Entwickler nennen einen solchen Ordner `_workspace_` (Arbeitsplatz), aber auch `apps` oder `software-projekte` ist ein guter Name.
+Wechsele nun in Dein _Terminal_ und mit `cd [Ordnername]` (_change directory_, Verzeichnis wechseln) in das Verzeichnis, in dem Du Dein Projekt auf Deinem PC speichern möchtest. Am besten Du erstellst dafür einen Ordner, der in Zukunft nur App-Projekte enthalten soll. Viele Entwickler nennen einen solchen Ordner `workspace` (Arbeitsplatz), aber auch `apps` oder `software-projekte` ist ein guter Name.
 
 Führe in dem Ordner folgenden Befehl aus:<br>
 `git clone [SSH clone URL]`<br>
