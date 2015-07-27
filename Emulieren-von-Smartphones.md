@@ -1,0 +1,1 @@
+wie man das Ionic Command Line Interface nutzt, um Android oder IOS zu emulieren
