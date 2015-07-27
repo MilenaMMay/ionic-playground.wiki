@@ -1,5 +1,5 @@
 | Befehl | Command  | Linux / Mac | Windows |
 |---|---|---|---|
-|   |   |cd   |cd  |
-|   |   |mv   |move   |
-|   |   |rm   |del   |
+| Verzeichnis wechseln | Change Directory | cd | cd |
+| Verschieben | Move | mv | move |
+| Löschen | Remove / Delete | rm | del |
