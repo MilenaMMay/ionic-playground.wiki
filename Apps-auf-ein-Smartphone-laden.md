@@ -1,0 +1,1 @@
+wie man eine Ionic App auf ein Android oder IOS Gerät lädt
