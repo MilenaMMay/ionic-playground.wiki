@@ -14,9 +14,20 @@ Das Projekt https://github.com/MilenaMMay/ionic-playground liegt in meinem öffe
 
 Github ist ein _Cloud-Service_, der das Versionskontrollsystem git nutzt. Zusätzlich bietet Github viele nützliche Funktionen, z.B. ein Wiki (siehe [[Dokumentation (Wiki)]]), eine gute grafische Darstellung von _Diffs_, Analysefunktionen und vor allem eine _Community_ (Gemeinschaft), die _Open Source Code_ (Offenen Quellcode) entwickelt, also öffentliche Software, die von anderen Entwicklern gebührenfrei genutzt werden kann und somit zur Bildung und zu günstigen Computersystemen beiträgt.
 
-# Github
-Installiere Git auf Deinem PC: https://git-scm.com/book/de/v1/Los-geht%E2%80%99s-Git-installieren
+# Git und Github verwenden
 
+## Git
+Installiere [Git auf Deinem PC](https://git-scm.com/book/de/v1/Los-geht%E2%80%99s-Git-installieren):
+
+### Mac
+Installiere Homebrew: http://brew.sh/ und führe dann<br>
+`brew install git`<br>
+aus.
+
+### Windows
+http://msysgit.github.com/
+
+## Github
 Erstelle Dir einen Account unter https://github.com/
 
 ## Ein neues Projekt erstellen
