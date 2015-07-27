@@ -12,7 +12,7 @@ Man kann Versionskontrollsysteme in einem eigenen Netzwerk auf einem eigenen Ser
 
 Das Projekt https://github.com/MilenaMMay/ionic-playground liegt in meinem öffentlichen (_public_) Bereich. Dadurch erlaube ich anderen Leuten, diese Informationen auch zu nutzen. Die Projekte, die wir in unserer Firma für unsere Kunden entwickeln, liegen im privaten Bereich unseres Firmen-Accounts. Wir und unsere Kunden verdienen mit dieser Software Geld, deshalb möchten wir sie nicht veröffentlichen. Überlegt euch also, was ihr öffentlich und was privat in die _Cloud_ (Wolke) ladet.
 
-Github ist ein _Cloud-Service_, der das Versionskontrollsystem git nutzt. Zusätzlich bietet Github viele nützliche Funktionen, ein Wiki (siehe [[Dokumentation (Wiki)]]), eine gute grafische Darstellung von _Diffs_, Analysefunktionen und vor allem eine _Community_ (Gemeinschaft), die _Open Source Code_ (Offenen Quellcode) entwickelt, also öffentliche Software, die von anderen Entwicklern gebührenfrei genutzt werden kann und somit zur Bildung und zu günstigen Computersystemen beiträgt.
+Github ist ein _Cloud-Service_, der das Versionskontrollsystem git nutzt. Zusätzlich bietet Github viele nützliche Funktionen, z.B. ein Wiki (siehe [[Dokumentation (Wiki)]]), eine gute grafische Darstellung von _Diffs_, Analysefunktionen und vor allem eine _Community_ (Gemeinschaft), die _Open Source Code_ (Offenen Quellcode) entwickelt, also öffentliche Software, die von anderen Entwicklern gebührenfrei genutzt werden kann und somit zur Bildung und zu günstigen Computersystemen beiträgt.
 
 # Github
 
