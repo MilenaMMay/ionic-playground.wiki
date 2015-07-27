@@ -14,7 +14,7 @@ Emulieren bedeutet Nachahmen, also tut ein Emulator so, als wäre er ein Smartph
 
 # Vorbereitung
 
-1. Du benötigst ein Ionic Projekt auf deinem PC. Folge der Anleitung [[https://github.com/MilenaMMay/ionic-playground/wiki/Versionskontrolle-%28Github%29]], um es zu erstellen.
+1. Du benötigst ein Ionic Projekt auf deinem PC. Folge der Anleitung unter [[Versionskontrolle (Github)]], um es zu erstellen.
 2. Du benötigst [node.js](https://nodejs.org/), eine Plattform, die von Ionic genutzt wird. Klicke auf _Install_ und folge der Anleitung.
 3. Du benötigst Apache Cordova, was Du mit dem _Node Package Manager_ (npm) installieren kannst. Öffne Dein _Terminal_ und tippe folgenden Befehl ein:
 `npm install -g cordova ionic`
