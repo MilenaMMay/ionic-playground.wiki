@@ -22,16 +22,17 @@ Emulieren bedeutet Nachahmen, also tut ein Emulator so, als wäre er ein Smartph
 
 1. Du benötigst ein Ionic Projekt auf deinem PC. Folge der Anleitung unter [[Versionskontrolle (Github)]], um es zu erstellen.
 2. Öffne Dein Terminal und wechsle in den Ordner, der unter Versionskontrolle ist und Dein Ionic Projekt enthält (`cd [Ordnername]`, cd steht für _change directory_, d.h. Verzeichnis wechseln)
-3. Verknüpfe Dein Projekt mit den Plattformen, für die Du den Emulator nutzen möchtest.<br>
-Tippe <br>
+3. Verknüpfe Dein Projekt mit den Plattformen, für die Du den Emulator nutzen möchtest.
+3.1 Tippe <br>
 `cordova platform list`<br>
-um eine Liste aller verfügbaren Plattformen zu erhalten. Installiere diejenigen, die Du benötigst, also z.B.<br>
+um eine Liste aller verfügbaren Plattformen zu erhalten. 
+3.2 Installiere diejenige, die Du benötigst, also z.B.<br>
 `ionic platform ios` (wenn Du mit einem Mac Rechner arbeitest)<br>
-`ionic platform android` (wenn Du mit einem Windows oder Linux Rechner arbeitest)<br>
-Führe erneut <br>
+`ionic platform android` (wenn Du mit einem Windows oder Linux Rechner arbeitest)
+3.3 Führe erneut <br>
 `cordova platform list`<br>
-aus, um zu sehen, dass die Plattform installiert wurde.<br>
-Welchen Emulator Du benutzen kannst, hängt davon ab, mit was für einem Rechner Du arbeitest. Du kannst auf einem Mac die App als IOS App emulieren und später auf ein Android Smartphone übertragen oder umgekehrt.
+aus, um zu sehen, dass die Plattform installiert wurde.
+3.4 Welchen Emulator Du benutzen kannst, hängt davon ab, mit was für einem Rechner Du arbeitest. Du kannst auf einem Mac die App als IOS App emulieren und später auf ein Android Smartphone übertragen oder umgekehrt.
 
 # Emulieren
 
