@@ -5,10 +5,10 @@ Erstelle ein neues Projekt (_new project_) mit einer leeren Startseite (_blank s
 Per _Drag and Drop_ (Ziehen und Loslassen) kannst du Komponenten (_Components_) auf deiner Seite (_Page_) platzieren.
 
 Die Komponenten heißen:
-* _Button Bar_, Knopfleiste, mehrere _Buttons_, die nebeneinander angeordnet sind
-* _Button_, Knopf, kann gedrückt werden, um eine Aktion auszuführen, z.B. um Informationen abzuschicken oder eine andere Seite aufzurufen
-* _Card_, Karte, optisch abgehobene Komponente mit _Header_ (Kopfzeile) und _Footer_ (Fußzeile)
-* _Heading_, Überschrift, größer als normaler Text
+* **_Button Bar_**, Knopfleiste, mehrere _Buttons_, die nebeneinander angeordnet sind
+* **_Button_**, Knopf, kann gedrückt werden, um eine Aktion auszuführen, z.B. um Informationen abzuschicken oder eine andere Seite aufzurufen
+* **_Card_**, Karte, optisch abgehobene Komponente mit _Header_ (Kopfzeile) und _Footer_ (Fußzeile)
+* **_Heading_**, Überschrift, größer als normaler Text
 * _Html_, _HyperText Markup Language_, "Übertext-Auszeichnungssprache", bietet die Möglichkeit, HTML-Schnipsel einzufügen, führt erstmal zu weit, darf aber ausprobiert werden, siehe auch [[HTML]]
 * _Image_
 * _List_
