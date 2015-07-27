@@ -10,7 +10,7 @@ Deshalb gibt es viele App-Hersteller, die für jedes Gerät (Android, IOS, Windo
 Ionic benutzt [Apache Cordova](https://cordova.apache.org/), eine Software, die eine Schnittstelle definiert, mit der man auf verschiedenen Smartphones die gleiche App ausführen kann.
 
 Diese App funktioniert allerdings nur auf Smartphones, nicht auf einem PC, weil dieser wieder eine andere Hardware verwendet als die Smartphones. Um unsere App am PC auszuprobieren, benötigen wir einen Emulator.
-Emulieren bedeutet Nachahmen, also tut ein Emulator so, als wäre er ein Smartphone und zwar ein ganz bestimmtes. Wenn man wissen möchte, wie die App sowohl mit einem Android als auch mit einem IOS Smartphone aussieht, kann man auch den Emulator nutzen, falls man kein echtes Gerät hat.
+Emulieren bedeutet Nachahmen, also tut ein Emulator so, als wäre er ein Smartphone und zwar ein ganz bestimmtes. Wenn man wissen möchte, wie die App mit einem Android als oder einem IOS Smartphone aussieht, kann man auch den Emulator nutzen, falls man kein echtes Gerät hat.
 
 # Vorbereitung einmalig pro PC
 
@@ -26,11 +26,12 @@ Emulieren bedeutet Nachahmen, also tut ein Emulator so, als wäre er ein Smartph
 Tippe <br>
 `cordova platform list`<br>
 um eine Liste aller verfügbaren Plattformen zu erhalten. Installiere diejenigen, die Du benötigst, also z.B.<br>
-`ionic platform ios`<br>
-`ionic platform android`<br>
+`ionic platform ios` (wenn Du mit einem Mac Rechner arbeitest)<br>
+`ionic platform android` (wenn Du mit einem Windows oder Linux Rechner arbeitest)<br>
 Führe erneut <br>
 `cordova platform list`<br>
-aus, um zu sehen, dass die Plattformen installiert wurden.
+aus, um zu sehen, dass die Plattform installiert wurde.<br>
+Welchen Emulator Du benutzen kannst, hängt davon ab, mit was für einem Rechner Du arbeitest. Du kannst auf einem Mac die App als IOS App emulieren und später auf ein Android Smartphone übertragen oder umgekehrt.
 
 # Emulieren
 
