@@ -1,6 +1,6 @@
-Wenn man einen Befehl kennt, aber nicht genau weiß, wie man ihn aufruft, kann man im _Terminal_ die Hilfe-Seiten anfragen:
-`man [Name des Befehls]` (Linux / Mac)
-`HELP [Name des Befehls]` (Windows)
+Wenn man einen Befehl kennt, aber nicht genau weiß, wie man ihn aufruft, kann man im _Terminal_ die Hilfe-Seiten anfragen:<br>
+`man [Name des Befehls]` (Linux / Mac)<br>
+`HELP [Name des Befehls]` (Windows)<br>
 
 | Befehl | Command  | Linux / Mac | Windows |
 |---|---|---|---|
