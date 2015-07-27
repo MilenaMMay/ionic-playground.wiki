@@ -54,6 +54,12 @@ aus. Siehe auch [[Kommandozeilen-Befehle]]
 8. Wechsle danach wieder in den Projekt-Ordner
 
 ### Ein neues Ionic Projekt ohne den Creator erstellen
+1. Stelle sicher, dass Du alle [Vorbereitungen einmalig pro PC](https://github.com/MilenaMMay/ionic-playground/wiki/Emulieren-von-Smartphones#vorbereitung-einmalig-pro-pc) abgeschlossen hast
+2. Wechsele im Terminal in Deinen Projekt-Ordner
+3. Führe einen der drei Befehle aus:
+ * `ionic start myApp blank` um eine leere App zu erstellen
+ * `ionic start myApp tabs` um eine App mit _Tabs_ (Reitern) zu erstellen 
+ * `ionic start myApp sidemenu` um eine App mit einem _Sidemenu_ (Seitenleiste) zu erstellen
 
 ## Zu einem bestehenden Repository beitragen
 
