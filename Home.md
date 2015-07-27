@@ -12,5 +12,5 @@ Nebenbei sollen weitere Fähigkeiten aus dem Bereich der Software-Entwicklung ve
 Warum Ionic?
 * Ionic bietet die Möglichkeit, der grafischen Programmierung mit dem Ionic Creator, sodass einfache Konzepte der Software-Entwicklung ohne die Hürde vermittelt werden können, die ein textbasierter Code-Editor stellt
 * Dennoch ist es möglich, den Code des Prototypen aus dem Ionic Creator zu extrahieren und dieses Projekt unter Versionskontrolle zu bringen, sodass der Prototyp _gemeinschaftlich_ weiterentwickelt werden kann und die Jugendlichen sich auch mit textueller Programmierung auseinandersetzen können und dabei auf ihrer vorherigen Arbeit aufbauen können
-* Ionic nutzt [Apache Cordova](https://cordova.apache.org/) und bietet den Entwicklern deshalb die Möglichkeit, Apps HTML5 und Javascript zu entwickeln, die auf verschiedenen Plattformen laufen (Android, IOS, Windows Phone, Blackberry) 
+* Ionic nutzt [Apache Cordova](https://cordova.apache.org/) und bietet den Entwicklern deshalb die Möglichkeit, Apps mit HTML5 und Javascript zu entwickeln, die auf verschiedenen Plattformen laufen (Android, IOS, Windows Phone, Blackberry) 
 * Präsentation über Ionic in Englisch: http://ionicframework.com/present-ionic/
