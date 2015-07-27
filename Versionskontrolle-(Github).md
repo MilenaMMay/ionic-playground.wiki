@@ -1,6 +1,6 @@
 # Hintergrund
 
-Du kennst das bestimmt, wenn Du einen Text schreibst oder schon mal programmiert hast: Du machst einen dummen Fehler, löscht aus Versehen etwas oder aus Absicht und stellst erst einige Zeit später fest, dass Du diesen Abschnitt der Datei doch gebrauchen kannst, aber mit "Rückgängig machen" lässt sich das verlorene nicht wieder herstellen. Oder Du arbeitest an verschiedenen PCs oder mit anderen Leuten zusammen an der gleichen Datei und schickst jede neue Version per Email hin und her.
+Du kennst das bestimmt, wenn Du einen Text schreibst oder schon mal programmiert hast: Du machst einen dummen Fehler, löscht aus Versehen etwas oder aus Absicht und stellst erst einige Zeit später fest, dass Du diesen Abschnitt der Datei doch gebrauchen kannst, aber mit "Rückgängig machen" lässt sich das Verlorene nicht wieder herstellen. Oder Du arbeitest an verschiedenen PCs oder mit anderen Leuten zusammen an der gleichen Datei und schickst jede neue Version per Email hin und her.
 
 Software-Entwickler kennen das, sie arbeiten häufig mit vielen Leuten an den gleichen Dateien und sie machen häufig Fehler, die sie erst Wochen oder Monate oder Jahre später bemerken und müssen dann herausfinden, welche Änderung diesen Fehler zur Anwendung (_App_) hinzugefügt hat.
 
