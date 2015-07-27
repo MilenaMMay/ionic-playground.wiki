@@ -12,13 +12,30 @@ Ionic benutzt [Apache Cordova](https://cordova.apache.org/), eine Software, die 
 Diese App funktioniert allerdings nur auf Smartphones, nicht auf einem PC, weil dieser wieder eine andere Hardware verwendet als die Smartphones. Um unsere App am PC auszuprobieren, benötigen wir einen Emulator.
 Emulieren bedeutet Nachahmen, also tut ein Emulator so, als wäre er ein Smartphone und zwar ein ganz bestimmtes. Wenn man wissen möchte, wie die App sowohl mit einem Android als auch mit einem IOS Smartphone aussieht, kann man auch den Emulator nutzen, falls man kein echtes Gerät hat.
 
-# Vorbereitung
+# Vorbereitung einmalig pro PC
+
+1. Du benötigst [node.js](https://nodejs.org/), eine Plattform, die von Ionic genutzt wird. Klicke auf _Install_ und folge der Anleitung.
+2. Du benötigst Apache Cordova, was Du mit dem _Node Package Manager_ (npm) installieren kannst. Öffne Dein _Terminal_ und tippe folgenden Befehl ein:<br>
+`npm install -g cordova ionic`
+
+# Vorbereitung einmalig pro Projekt
 
 1. Du benötigst ein Ionic Projekt auf deinem PC. Folge der Anleitung unter [[Versionskontrolle (Github)]], um es zu erstellen.
-2. Du benötigst [node.js](https://nodejs.org/), eine Plattform, die von Ionic genutzt wird. Klicke auf _Install_ und folge der Anleitung.
-3. Du benötigst Apache Cordova, was Du mit dem _Node Package Manager_ (npm) installieren kannst. Öffne Dein _Terminal_ und tippe folgenden Befehl ein:<br>
-`npm install -g cordova ionic`
+2. Öffne Dein Terminal und wechsle in den Ordner, der unter Versionskontrolle ist und Dein Ionic Projekt enthält (`cd [Ordnername]`, cd steht für _change directory_, d.h. Verzeichnis wechseln)
+3. Verknüpfe Dein Projekt mit den Plattformen, für die Du den Emulator nutzen möchtest.<br>
+Tippe <br>
+`cordova platform list`<br>
+um eine Liste aller verfügbaren Plattformen zu erhalten. Installiere diejenigen, die Du benötigst, also z.B.<br>
+`ionic platform ios`<br>
+`ionic platform android`<br>
+Führe erneut <br>
+`cordova platform list`<br>
+aus, um zu sehen, dass die Plattformen installiert wurden.
 
 # Emulieren
 
-1. Öffne Dein Terminal und wechsle in den Ordner, der unter Versionskontrolle ist und Dein Ionic Projekt enthält (`cd [Ordnername]`, cd steht für _change directory_, d.h. Verzeichnis wechseln)
+1. Immer, wenn Du etwas an Deinem Projekt verändert hast, musst Du es neu "bauen", das bedeutet, von menschenlesbarer in maschinenlesbare Sprache umwandeln. Dazu führst Du folgenden Befehl aus:<br>
+`ionic build [platform]`<br>
+wobei Du statt [platform] die gewünschte Plattform (android, ios) einträgst.
+2. Danach startest Du den Emulator mit:<br>
+`ionic emulate [platform]`<br>
