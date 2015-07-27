@@ -1,0 +1,1 @@
+Zusammenarbeit an den gleichen Dateien über ein Versionskontrollsystem
