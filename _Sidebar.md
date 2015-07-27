@@ -2,6 +2,7 @@ Einleitung: [[Home]]
 <br>
 <br>
 Apps entwickeln mit Ionic
+<br>
 * [[Prototypen bauen]]
 * [[Emulieren von Smartphones]]
 * [[Apps auf ein Smartphone laden]]
@@ -9,6 +10,7 @@ Apps entwickeln mit Ionic
 <br>
 <br>
 Software-Entwicklung
+<br>
 * [[Versionskontrolle (Github)]]
 * [[Dokumentation (Wiki)]]
 * [[Arbeitsmethodik (Kanban)]]
