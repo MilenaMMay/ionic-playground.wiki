@@ -15,10 +15,23 @@ Das Projekt https://github.com/MilenaMMay/ionic-playground liegt in meinem öffe
 Github ist ein _Cloud-Service_, der das Versionskontrollsystem git nutzt. Zusätzlich bietet Github viele nützliche Funktionen, z.B. ein Wiki (siehe [[Dokumentation (Wiki)]]), eine gute grafische Darstellung von _Diffs_, Analysefunktionen und vor allem eine _Community_ (Gemeinschaft), die _Open Source Code_ (Offenen Quellcode) entwickelt, also öffentliche Software, die von anderen Entwicklern gebührenfrei genutzt werden kann und somit zur Bildung und zu günstigen Computersystemen beiträgt.
 
 # Github
+Erstelle Dir einen Account unter https://github.com/
 
-1. Erstelle Dir einen Account unter https://github.com/
+## Ein neues Projekt erstellen
+Projekte heißen bei Github _Repository_ (Ablage), also klicke auf "New Repository", um ein neues Projekt zu erstellen. Als _Repository Name_ nimmst Du einen aussagekräftigen Namen für die App, die Du entwickeln möchtest.
 
-## Ein neues Repository erstellen
+Es gibt die Möglichkeit, "Initialize this repository with a README" zu wählen. Das heißt "Erstelle für dieses Repository eine README (Lies Mich) Datei".
+Die README ist das "Deckblatt" eines Projekts und wird angezeigt, wenn man in Github auf der Hauptseite des Projekts ist. Wähl die Option erstmal aus und überleg Dir später, was Du in die README schreiben möchtest. Jedes Projekt hat auch ein Wiki, sodass man unterscheiden muss, welche Informationen man in die README und welche ins Wiki schreibt.
+
+Nachdem Du das Projekt erstellt hast, siehst Du in Github die "SSH clone URL". Diese kopierst Du in die Zwischenablage.
+
+Wechsele nun in Dein _Terminal_ und mit `cd [Ordnername]` (_change directory_, Verzeichnis wechseln) in das Verzeichnis, in dem Du Dein Projekt auf Deinem PC speichern möchtest. Am besten Du erstellst dafür einen Ordner, der in Zukunft nur App-Projekte enthalten soll. Viele Entwickler nennen einen solchen Ordner `_workspace_` (Arbeitsplatz), aber auch `apps` oder `software-projekte` ist ein guter Name.
+
+Führe in dem Ordner folgenden Befehl aus:<br>
+`git clone [SSH clone URL]`<br>
+Wobei Du [SSH clone URL] mit der tatsächlichen URL ersetzt, die Du in die Zwischenablage kopiert hast.
+
+Mit `cd [Name des Repositories]` wechselst Du in den Projekt-Ordner. Dieser steht unter Versionskontrolle. Das erkennst Du daran, dass Du `git status` aufrufen kannst.
 
 ### Ein mit dem Ionic Creator erstelltes Projekt importieren
 
