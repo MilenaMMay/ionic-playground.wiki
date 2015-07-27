@@ -4,7 +4,7 @@ Du kennst das bestimmt, wenn Du einen Text schreibst oder schon mal programmiert
 
 Software-Entwickler kennen das, sie arbeiten häufig mit vielen Leuten an den gleichen Dateien und sie machen häufig Fehler, die sie erst Wochen oder Monate oder Jahre später bemerken und müssen dann herausfinden, welche Änderung diesen Fehler zur Anwendung (_App_) hinzugefügt hat.
 
-Deshalb wurden Versionskontrollsysteme (_Version Control Systems_) erfunden. Sie heißen z.B. CVS, SVN und git.
+Deshalb wurden Versionskontrollsysteme (_Version Control Systems_) erfunden. Sie heißen z.B. CVS, SVN und Git.
 
 In einem Versionskontrollsystem gibt es verschiedene Nutzer, die gemeinsam an einem Projekt arbeiten. Fügt ein Nutzer etwas zum Projekt hinzu, schreibt er dazu eine Nachricht (_Commit Message_), in der kurz beschrieben ist, um was für eine Änderung es sich handelt. Das System fügt Datum, Uhrzeit und den Namen des Nutzers hinzu, sodass alle Nutzer nachvollziehen können, warum und wann wer welche Änderung durchgeführt hat. Diese kann man sich jederzeit in einem _Diff_ (_Difference_, Unterschied) ansehen.
 
@@ -15,6 +15,8 @@ Das Projekt https://github.com/MilenaMMay/ionic-playground liegt in meinem öffe
 Github ist ein _Cloud-Service_, der das Versionskontrollsystem git nutzt. Zusätzlich bietet Github viele nützliche Funktionen, z.B. ein Wiki (siehe [[Dokumentation (Wiki)]]), eine gute grafische Darstellung von _Diffs_, Analysefunktionen und vor allem eine _Community_ (Gemeinschaft), die _Open Source Code_ (Offenen Quellcode) entwickelt, also öffentliche Software, die von anderen Entwicklern gebührenfrei genutzt werden kann und somit zur Bildung und zu günstigen Computersystemen beiträgt.
 
 # Github
+Installiere Git auf Deinem PC: https://git-scm.com/book/de/v1/Los-geht%E2%80%99s-Git-installieren
+
 Erstelle Dir einen Account unter https://github.com/
 
 ## Ein neues Projekt erstellen
