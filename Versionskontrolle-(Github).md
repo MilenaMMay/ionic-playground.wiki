@@ -1,1 +1,32 @@
-Zusammenarbeit an den gleichen Dateien über ein Versionskontrollsystem
+# Hintergrund
+
+Du kennst das bestimmt, wenn Du einen Text schreibst oder schon mal programmiert hast: Du machst einen dummen Fehler, löscht aus Versehen etwas oder aus Absicht und stellst erst einige Zeit später fest, dass Du diesen Abschnitt der Datei doch gebrauchen kannst, aber mit "Rückgängig machen" lässt sich das verlorene nicht wieder herstellen. Oder Du arbeitest an verschiedenen PCs oder mit anderen Leuten zusammen an der gleichen Datei und schickst jede neue Version per Email hin und her.
+
+Software-Entwickler kennen das, sie arbeiten häufig mit vielen Leuten an den gleichen Dateien und sie machen häufig Fehler, die sie erst Wochen oder Monate oder Jahre später bemerken und müssen dann herausfinden, welche Änderung diesen Fehler zur Anwendung (_App_) hinzugefügt hat.
+
+Deshalb wurden Versionskontrollsysteme (_Version Control Systems_) erfunden. Sie heißen z.B. CVS, SVN und git.
+
+In einem Versionskontrollsystem gibt es verschiedene Nutzer, die gemeinsam an einem Projekt arbeiten. Fügt ein Nutzer etwas zum Projekt hinzu, schreibt er dazu eine Nachricht (_Commit Message_), in der kurz beschrieben ist, um was für eine Änderung es sich handelt. Das System fügt Datum, Uhrzeit und den Namen des Nutzers hinzu, sodass alle Nutzer nachvollziehen können, warum und wann wer welche Änderung durchgeführt hat. Diese kann man sich jederzeit in einem _Diff_ (_Difference_, Unterschied) ansehen.
+
+Man kann Versionskontrollsysteme in einem eigenen Netzwerk auf einem eigenen Server aufsetzen, aber das ist aufwändig. Wir nutzen stattdessen einen _Cloud-Service_ ("Wolken-Dienst"). Ein _Cloud-Service_ ist überall im Internet verfügbar und unterscheidet meist zwischen öffentlichen (_public_) und privaten (_private_) Informationen. Wenn man seine Informationen öffentlich macht, zahlt man meist nichts, da andere diese Informationen nutzen können. Wenn man einen Cloud-Service so nutzen möchte, dass die dort abgelegten Informationen privat bleiben, muss man meist eine Gebühr zahlen.
+
+Das Projekt https://github.com/MilenaMMay/ionic-playground liegt in meinem öffentlichen (_public_) Bereich. Dadurch erlaube ich anderen Leuten, diese Informationen auch zu nutzen. Die Projekte, die wir in unserer Firma für unsere Kunden entwickeln, liegen im privaten Bereich unseres Firmen-Accounts. Wir und unsere Kunden verdienen mit dieser Software Geld, deshalb möchten wir sie nicht veröffentlichen. Überlegt euch also, was ihr öffentlich und was privat in die _Cloud_ (Wolke) ladet.
+
+Github ist ein _Cloud-Service_, der das Versionskontrollsystem git nutzt. Zusätzlich bietet Github viele nützliche Funktionen, ein Wiki (siehe [[Dokumentation (Wiki)]]), eine gute grafische Darstellung von _Diffs_, Analysefunktionen und vor allem eine _Community_ (Gemeinschaft), die _Open Source Code_ (Offenen Quellcode) entwickelt, also öffentliche Software, die von anderen Entwicklern gebührenfrei genutzt werden kann und somit zur Bildung und zu günstigen Computersystemen beiträgt.
+
+# Github
+
+1. Erstelle Dir einen Account unter https://github.com/
+
+## Ein neues Repository erstellen
+
+### Ein mit dem Ionic Creator erstelltes Projekt importieren
+
+### Ein neues Ionic Projekt ohne den Creator erstellen
+
+## Zu einem bestehenden Repository beitragen
+
+## Funktionen von git
+### Commit
+### Pull
+### Push
