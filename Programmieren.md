@@ -1,0 +1,1 @@
+wie man den Code des Prototyps in einem Texteditor anpasst und erweitert
