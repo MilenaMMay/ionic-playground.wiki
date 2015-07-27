@@ -32,3 +32,5 @@ Die Komponenten können nacheinander auf der Seite platziert oder ineinander ges
 Beachte, dass nicht alle Komponenten direkt auf der Seite liegen dürfen. Manche benötigen eine andere Komponente als _Wrapper_ (Hülle). 
 * Alle Komponenten, in die der Nutzer etwas eingeben oder etwas auswählen kann, müssen in einer _Form_ geschachtelt sein. Das betrifft die Komponenten _Checkbox_, _Input_, _Radio_, _Range_, _Search_, _Select_ und _Toggle_. **(TODO Milena: Was ist mit der _Textarea_?)**
 * _Items_ können nur in einer Liste (_List_) verwendet werden, also _Item Divider_, _Item_ und _Item Thumbnail_.
+
+**Achtung:** Die Performance des Ionic Creators ist manchmal schlecht. Es kann sein, dass man keine Möglichkeiten hat, Seiten zu verknüpfen, obwohl man verschiedene Seiten angelegt hat. Da hilft nur: Geduld, nochmal laden, später nochmal probieren.
