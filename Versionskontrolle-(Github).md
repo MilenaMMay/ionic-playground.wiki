@@ -57,9 +57,15 @@ aus. Siehe auch [[Kommandozeilen-Befehle]]
 1. Stelle sicher, dass Du alle [Vorbereitungen einmalig pro PC](https://github.com/MilenaMMay/ionic-playground/wiki/Emulieren-von-Smartphones#vorbereitung-einmalig-pro-pc) abgeschlossen hast
 2. Wechsele im Terminal in Deinen Projekt-Ordner
 3. Führe einen der drei Befehle aus:
- * `ionic start myApp blank` um eine leere App zu erstellen
- * `ionic start myApp tabs` um eine App mit _Tabs_ (Reitern) zu erstellen 
- * `ionic start myApp sidemenu` um eine App mit einem _Sidemenu_ (Seitenleiste) zu erstellen
+ * `ionic start temp blank` um eine leere App im Ordner `temp` zu erstellen
+ * `ionic start temp tabs` um eine App mit _Tabs_ (Reitern) im Ordner `temp` zu erstellen 
+ * `ionic start temp sidemenu` um eine App mit einem _Sidemenu_ (Seitenleiste) im Ordner `temp` zu erstellen
+4. Mit `git status` siehst Du jetzt einen neuen Ordner temp in Deinem git Repository
+5. Du möchtest aber den Inhalt dieses Ordners direkt in Deinem Verzeichnis liegen haben, also führst Du<br>
+`cd .. && mv [Name des Repositories]/temp/* [Name des Repositories] && rm -r [Name des Repositories]/temp` (Mac oder Linux)<br>
+`cd .. && move [Name des Repositories]/temp/* [Name des Repositories] && del [Name des Repositories]/temp`  (Windows)<br>
+aus. Siehe auch [[Kommandozeilen-Befehle]]
+6. Wechsle danach wieder in den Projekt-Ordner
 
 ## Zu einem bestehenden Repository beitragen
 
