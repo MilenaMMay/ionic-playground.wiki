@@ -77,6 +77,22 @@ Wenn Du möchtest, dass nur Menschen, denen Du das erlaubt hast, zu Deinem Repos
 Wenn Du zu öffentlichen Repositories von Menschen beitragen möchtest, die Du nicht persönlich kennst, weil Du gerne ein Teil der _Open Source Community_ (Gemeinschaft für öffentlichen Quellcode) werden möchtest, beachte die Regeln der Zusammenarbeit, die hier gelten, siehe auch: https://help.github.com/categories/collaborating/
 
 ## Funktionen von git
-### Commit
-### Pull
-### Push
+### _Status_ (Zustand)
+`git status` listet die aktuellen Änderungen auf und in welchem Zustand sie sich befinden.
+
+### _Diff_ (_Difference_, Unterschiede)
+`git diff` zeigt die Änderungen an, die man an den Dateien vorgenommen hat, die unter Versionskontrolle stehen.
+
+### _Add_ (Hinzufügen)
+`git add [Name der Datei oder des Ordners]` fügt die Datei oder den Ordner der _Stage_ ((Vor-)Stufe) hinzu. Die Dateien in der _Stage_ sind jetzt bereit für den Commit. Änderungen (_Changes_), die noch nicht in der Vorstufe (_not staged_) sind sowie Dateien, die nicht unter Versionskontrolle sind (_untracked files_), werden nicht committed. So kann man kleine Pakete von Änderungen in einen Commit bündeln und muss nicht alle Änderungen auf einmal hochladen.
+
+`git add .` fügt alle Änderungen der _Stage_ hinzu.
+
+### _Commit_ (Übergeben)
+`git commit -m "[Commit Message]"` führt einen Commit durch, wobei die [Commit Message] kurz erklären soll, was und warum es geändert wurde. Die Änderungen sind jetzt gebündelt, aber noch nicht hochgeladen.
+
+### _Pull_ (Ziehen, Holen)
+Bevor man die eigenen Änderungen hochlädt, sollte man `git pull --rebase` ausführen. Damit lädt man den aktuellen Stand des Repositories herunter. _Rebase_ bedeutet "eine neue Basis setzen" und bewirkt, dass der _Commit_, den man noch hochladen möchte, den Änderungen, die bereits hochgeladen sind, nachgestellt wird. Manchmal passieren beim _Pullen_ _Merge_-Konflikte (_Merge_, Zusammenführen), weil jemand anderes die gleiche Zeile verändert hat wie man selbst. Diese muss man auflösen, bevor man die eigenen Änderungen hochlädt.
+
+### _Push_ (Schubsen, Wegschieben)
+Mit `git push` lädt man die aktuell _committeten_ Änderungen hoch. Jetzt kann man sie auch im Browser auf Github sehen und den _Diff_ dort nochmal überprüfen.
