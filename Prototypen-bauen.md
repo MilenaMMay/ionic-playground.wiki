@@ -6,15 +6,15 @@ Per _Drag and Drop_ (Ziehen und Loslassen) kannst du Komponenten (_Components_) 
 
 Die Komponenten heißen:
 * **_Button Bar_**, Knopfleiste, mehrere _Buttons_, die nebeneinander angeordnet sind
-* **_Button_**, Knopf, kann gedrückt werden, um eine Aktion auszuführen, z.B. um Informationen abzuschicken oder eine andere Seite aufzurufen
+* **_Button_**, Knopf, kann gedrückt werden, um eine Aktion auszuführen, z.B. um Informationen abzuschicken oder eine andere Seite aufzurufen (mit _Link_, Verknüpfung)
 * **_Card_**, Karte, optisch abgehobene Komponente mit _Header_ (Kopfzeile) und _Footer_ (Fußzeile)
 * **_Heading_**, Überschrift, größer als normaler Text
 * **_Html_**, _HyperText Markup Language_, "Übertext-Auszeichnungssprache", bietet die Möglichkeit, HTML-Schnipsel einzufügen, führt erstmal zu weit, darf aber ausprobiert werden, siehe auch [[HTML]]
-* _Image_
-* _List_
-* _Markdown_
-* _Spacer_
-* _Checkbox_
+* _Image_, Bild, benötigt eine URL als Quelle (_Image src_, _src_ steht für _source_ = Quelle), wenn du ein öffentliche Bild braucht, nutze http://lorempixel.com
+* _List_, Liste, enthält Elemente (_Items_)
+* _Markdown_, bietet ähnlich wie die _Html_ Komponente die Möglichkeit, einen Text-Bereich freier zu gestalten, mit der _Markdown_ Sprache, siehe hierzu [[Dokumentation (Wiki)]]
+* _Spacer_, Abstandshalter (_Space_ bedeutet leerer Raum, deshalb heißt sowohl das Weltall als auch die Leertaste _Space_), kann beliebigen Abstand zwischen Komponenten erzeugen, aber nur nutzen, wenn wirklich nötig, die Komponenten sind so gebaut, dass sie unter und nebeneinander gut aussehen und zu viele eigene Abstände nicht nötig sein sollten
+* _Checkbox_, 
 * _Form_
 * _Input_
 * _Radio_
