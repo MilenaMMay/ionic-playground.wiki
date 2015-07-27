@@ -71,6 +71,7 @@ aus. Siehe auch [[Kommandozeilen-Befehle]]
 Auch zu Repositories von Freunden kannst Du beitragen wie zu Deinem eigenen. Also kannst Du es auch mit<br>
 `git clone [SSH clone URL]`<br>
 runterladen und dazu beitragen. Wichtig ist nur: Sprich Dich mit den Leuten ab, zu deren Repositories Du beitragen möchtest.
+
 Wenn Du zu öffentlichen Repositories von Menschen beitragen möchtest, die Du nicht persönlich kennst, weil Du gerne ein Teil der _Open Source Community_ (Gemeinschaft für öffentlichen Quellcode) werden möchtest, beachte die Regeln der Zusammenarbeit, die hier gelten, siehe auch: https://help.github.com/categories/collaborating/
 
 ## Funktionen von git
