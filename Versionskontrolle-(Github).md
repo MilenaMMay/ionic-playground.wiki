@@ -41,6 +41,17 @@ Wobei Du [SSH clone URL] mit der tatsächlichen URL ersetzt, die Du in die Zwisc
 Mit `cd [Name des Repositories]` wechselst Du in den Projekt-Ordner. Dieser steht unter Versionskontrolle. Das erkennst Du daran, dass Du `git status` aufrufen kannst.
 
 ### Ein mit dem Ionic Creator erstelltes Projekt importieren
+1. Stelle sicher, dass Du alle [Vorbereitungen einmalig pro PC](https://github.com/MilenaMMay/ionic-playground/wiki/Emulieren-von-Smartphones#vorbereitung-einmalig-pro-pc) abgeschlossen hast
+2. Klicke im Ionic Creator auf "Export"
+3. Kopiere den zweiten Eintrag, der ungefähr so aussieht `ionic start [appName] creator:641a...` in die Zwischenablage
+4. Wechsele im Terminal in Deinen Projekt-Ordner
+5. Führe den kopierten Befehl dort aus, wobei Du [appName] durch `temp` (temporär) ersetzt
+6. Mit `git status` siehst Du jetzt einen neuen Ordner temp in Deinem git Repository
+7. Du möchtest aber den Inhalt dieses Ordners direkt in Deinem Verzeichnis liegen haben, also führst Du<br>
+`cd .. && mv [Name des Repositories]/temp/* [Name des Repositories] && rm -r [Name des Repositories]/temp` (Mac oder Linux)<br>
+`cd .. && move [Name des Repositories]/temp/* [Name des Repositories] && del [Name des Repositories]/temp`  (Windows)<br>
+Siehe auch [[Kommandozeilen-Befehle]]
+8. Wechsle danach wieder in den Projekt-Ordner
 
 ### Ein neues Ionic Projekt ohne den Creator erstellen
 
