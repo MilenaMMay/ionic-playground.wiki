@@ -1,0 +1,1 @@
+Teilen von Informationen über ein Wiki
