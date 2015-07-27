@@ -50,7 +50,7 @@ Mit `cd [Name des Repositories]` wechselst Du in den Projekt-Ordner. Dieser steh
 7. Du möchtest aber den Inhalt dieses Ordners direkt in Deinem Verzeichnis liegen haben, also führst Du<br>
 `cd .. && mv [Name des Repositories]/temp/* [Name des Repositories] && rm -r [Name des Repositories]/temp` (Mac oder Linux)<br>
 `cd .. && move [Name des Repositories]/temp/* [Name des Repositories] && del [Name des Repositories]/temp`  (Windows)<br>
-Siehe auch [[Kommandozeilen-Befehle]]
+aus. Siehe auch [[Kommandozeilen-Befehle]]
 8. Wechsle danach wieder in den Projekt-Ordner
 
 ### Ein neues Ionic Projekt ohne den Creator erstellen
