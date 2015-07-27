@@ -1,0 +1,1 @@
+Organisation eines Teams mit Kanban
