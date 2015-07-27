@@ -18,20 +18,14 @@ Github ist ein _Cloud-Service_, der das Versionskontrollsystem git nutzt. Zusät
 
 ## Git
 Installiere [Git auf Deinem PC](https://git-scm.com/book/de/v1/Los-geht%E2%80%99s-Git-installieren):
-
-### Mac
-Installiere Homebrew: http://brew.sh/ und führe dann<br>
-`brew install git`<br>
-aus.
-
-### Windows
-http://msysgit.github.com/
+* Mac: http://sourceforge.net/projects/git-osx-installer/
+* Windows: http://msysgit.github.com/
 
 ## Github
 Erstelle Dir einen Account unter https://github.com/
 
 ## Ein neues Projekt erstellen
-Projekte heißen bei Github _Repository_ (Ablage), also klicke auf "New Repository", um ein neues Projekt zu erstellen. Als _Repository Name_ nimmst Du einen aussagekräftigen Namen für die App, die Du entwickeln möchtest.
+Projekte heißen bei Github _Repository_ (Ablage), also klicke in Github auf "New Repository", um ein neues Projekt zu erstellen. Als _Repository Name_ nimmst Du einen aussagekräftigen Namen für die App, die Du entwickeln möchtest.
 
 Es gibt die Möglichkeit, "Initialize this repository with a README" zu wählen. Das heißt "Erstelle für dieses Repository eine README (Lies Mich) Datei".
 Die README ist das "Deckblatt" eines Projekts und wird angezeigt, wenn man in Github auf der Hauptseite des Projekts ist. Wähl die Option erstmal aus und überleg Dir später, was Du in die README schreiben möchtest. Jedes Projekt hat auch ein Wiki, sodass man unterscheiden muss, welche Informationen man in die README und welche ins Wiki schreibt.
