@@ -13,3 +13,6 @@ Einleitung: [[Home]]<br>
 [[Versionskontrolle (Github)]]<br>
 [[Dokumentation (Wiki)]]<br>
 [[Arbeitsmethodik (Kanban)]]<br>
+<br>
+**Tipps**<br>
+[[Kommandozeilen-Befehle]]
