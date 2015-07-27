@@ -41,3 +41,7 @@ aus, um zu sehen, dass die Plattform installiert wurde.
 wobei Du statt [platform] die gewünschte Plattform (android, ios) einträgst.
 2. Danach startest Du den Emulator mit:<br>
 `ionic emulate [platform]`<br>
+
+# Weiterführende Links
+
+Indem Du die Befehle `ionic ...` ausgeführt hast, hast Du das Ionic CLI (Command Line Interface, Kommandozeilen-Schnittstelle) verwendet. Emulieren ist nur ein Teil der möglichen Befehle. Wenn Dich interessiert, was die Schnittstelle noch bereithält, findest Du die Dokumentation hier: http://ionicframework.com/docs/cli/
