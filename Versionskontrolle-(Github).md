@@ -72,6 +72,8 @@ Auch zu Repositories von Freunden kannst Du beitragen wie zu Deinem eigenen. Als
 `git clone [SSH clone URL]`<br>
 runterladen und dazu beitragen. Wichtig ist nur: Sprich Dich mit den Leuten ab, zu deren Repositories Du beitragen möchtest.
 
+Wenn Du möchtest, dass nur Menschen, denen Du das erlaubt hast, zu Deinem Repository beitragen, kannst das in den Einstellungen (_Settings_) eines _Repositories_ angeben.
+
 Wenn Du zu öffentlichen Repositories von Menschen beitragen möchtest, die Du nicht persönlich kennst, weil Du gerne ein Teil der _Open Source Community_ (Gemeinschaft für öffentlichen Quellcode) werden möchtest, beachte die Regeln der Zusammenarbeit, die hier gelten, siehe auch: https://help.github.com/categories/collaborating/
 
 ## Funktionen von git
