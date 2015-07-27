@@ -1,5 +1,3 @@
-wie man das Ionic Command Line Interface nutzt, um Android oder IOS zu emulieren
-
 # Hintergrund
 
 Software benötigt Hardware um zu funktionieren. Hardware, das sind Computer aller Art, also PCs, Laptops, Smartphones, Smartwatches, Fernseher, Waschmaschinen, etc.
