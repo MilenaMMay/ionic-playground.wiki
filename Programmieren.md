@@ -30,9 +30,13 @@ Sie enhalten (manche Ordner enthalten einige Dateien nicht):
 # Entwicklungsumgebung
 Um zu programmieren, benötigst Du eine Entwicklungsumgebung. Es gibt IDEs, Integrated Development Environments, Integrierte Entwicklungsumgebungen, das sind spezielle Programme, die Dich beim Programmieren unterstützen.
 
-Wir benutzen aber nur einen Texteditor und die Konsole. Mit dem Texteditor bearbeiten wir den Code. Mit der Konsole können wir die Git Befehle nutzen (siehe [[Versionskontrolle (Github)]]) und das Ionic CLI zum Bauen, Emulieren und Hochladen unserer App (siehe [[Emulieren von Smartphones]] [[Apps auf ein Smartphone laden]]).
+Wir benutzen aber nur einen Texteditor und die Konsole. 
+
+Mit dem Texteditor bearbeiten wir den Code. Der Vorteil eines Texteditors liegt darin, dass er den Code sehr viel schneller lädt als eine IDE, weil diese meist viele Unterstützungs-Programme laden muss.
 
 Als Texteditor kann man zum Beispiel [Sublime](http://www.sublimetext.com/) oder [Notepad++](https://notepad-plus-plus.org/) nutzen. Aber es geht auch der bereits installierte Texteditor des PCs.
+
+Mit der Konsole können wir die Git Befehle nutzen (siehe [[Versionskontrolle (Github)]]) und das Ionic CLI zum Bauen, Emulieren und Hochladen unserer App (siehe [[Emulieren von Smartphones]] [[Apps auf ein Smartphone laden]]). Die Konsole ist sehr mächtig, weil man viele Programme installieren kann, die einem beim Programmieren unterstützen. Anders als bei der IDE werden diese nicht beim Start geladen, sondern nur, wenn man sie braucht.
 
 # Weiterführende Links
 * Ionic Concepts (Englisch): http://ionicframework.com/docs/concepts/structure.html
