@@ -5,5 +5,6 @@ Bevor Du jedoch weiterentwickeln kannst, solltest Du den generierten Code mensch
 In den nächsten Schritten erkläre ich, wie ich ein Ionic Creator Projekt refactored habe. Das Wichtigste beim Programmieren ist, dass man kleine Schritte macht und nach jedem Schritt testet, ob die Software noch funktioniert, d.h. einmal den Emulator (`ionic build` und `ionic emulate`) ausführt und die App ausprobiert.
 * Teile den Code für die verschiedenen Seiten in verschiedene Dateien
 (Änderungen im Ordner platforms sind generiert): https://github.com/MilenaMMay/ionic-playground/commit/35a3b11f3a5590d3bec281f760048e92217d72a8#diff-ab469c2203f00940178ab4d78eacaad6
+* Gib den Seiten menschenlesbare Namen, die ausdrücken, wofür diese Seite ist (Änderungen im platforms Ordner sind generiert): https://github.com/MilenaMMay/ionic-playground/commit/9b77aa0128454324deacf4632c52675ad6184b01#diff-1963d26dca8cbfe9aeec5b5b0d6bc6c9
 
 Wenn die App anders aussieht als im Creator, kann es sein, dass Du einen Bug gefunden hast. Hier sind alle [bekannten Bugs des Ionic Creators](https://github.com/driftyco/ionic-creator-issues/issues) gelistet.
