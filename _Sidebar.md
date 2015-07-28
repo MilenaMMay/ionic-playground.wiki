@@ -4,7 +4,8 @@ Einleitung: [[Home]]<br>
 [[Prototypen bauen]]<br>
 [[Emulieren von Smartphones]]<br>
 [[Apps auf ein Smartphone laden]]<br>
-[[Programmieren]]<br>
+[[Programmieren: Einstieg]]<br>
+[[Programmieren: Beispiele]]<br>
 <br>
 **Anfangen**<br>
 [[Starte mit einem Prototypen]]<br>
