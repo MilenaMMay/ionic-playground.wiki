@@ -1,6 +1,6 @@
 Der Ionic Creator hilft beim visuellen Prototypen. Erstelle einen Prototyp und exportiere ihn, siehe [[Prototypen bauen]].
 
-Bevor Du jedoch weiterentwickeln kannst, solltest Du den generierten Code menschenlesbarer machen (_refactoren_, überarbeiten), d.h. teile die index.html in verschiedene Templates. Orientiere Dich dabei an der Struktur wie Du sie in meinem Beispiel Projekt oder einem Projekt, das mit der Ionic CLI erzeugt wurde, vorfindest.
+Bevor Du jedoch weiterentwickeln kannst, solltest Du den generierten Code menschenlesbarer machen (_refactoren_, überarbeiten). Orientiere Dich dabei an der Struktur wie Du sie in meinem Beispiel Projekt oder einem Projekt, das mit der Ionic CLI erzeugt wurde, vorfindest.
 
 In den nächsten Schritten erkläre ich, wie ich ein Ionic Creator Projekt refactored habe. Das Wichtigste beim Programmieren ist, dass man kleine Schritte macht und nach jedem Schritt testet, ob die Software noch funktioniert, d.h. einmal den Emulator (`ionic build` und `ionic emulate`) ausführt und die App ausprobiert.
 * Teile den Code für die verschiedenen Seiten in verschiedene Dateien
