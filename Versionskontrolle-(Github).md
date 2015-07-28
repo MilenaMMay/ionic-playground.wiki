@@ -62,7 +62,7 @@ aus. Siehe auch [[Kommandozeilen-Befehle]]
  * `ionic start temp sidemenu` um eine App mit einem _Sidemenu_ (Seitenleiste) im Ordner `temp` zu erstellen
 4. Mit `git status` siehst Du jetzt einen neuen Ordner temp in Deinem git Repository
 5. Du möchtest aber den Inhalt dieses Ordners direkt in Deinem Verzeichnis liegen haben, also führst Du<br>
-`cd .. && mv [Name des Repositories]/temp/* [Name des Repositories] && rm -r [Name des Repositories]/temp` (Mac oder Linux)<br>
+`{local dir="[Name des Repositories]"; cd .. && mv $dir/$dir/* $dir && rm -r $dir/$dir && cd $dir}` (Mac oder Linux)<br>
 `cd .. && move [Name des Repositories]/temp/* [Name des Repositories] && del [Name des Repositories]/temp`  (Windows)<br>
 aus. Siehe auch [[Kommandozeilen-Befehle]]
 6. Wechsle danach wieder in den Projekt-Ordner
