@@ -48,7 +48,7 @@ Im Wesentlichen brauchst Du Dich nur auf folgende Dateien konzentrieren:
 
 
 # Aufgaben
-Egal, was Du machst, bring Dein Projekt unter [[Versionskontrolle (Github)]]
+Egal, was Du machst, bring Dein Projekt unter [[Versionskontrolle (Github)]].
 
 Arbeitet zusammen! Zu zweit, zu dritt oder zu viert, mal zu zweit an einem PC, mal alleine an einem PC, sodass ihr euch gegenseitig helfen könnt, aber auch kleine Aufgaben alleine lösen könnt und versteht, wie man mit Git gemeinsam an einem Repository arbeiten kann.
 
