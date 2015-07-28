@@ -19,7 +19,7 @@ Sie enhalten (manche Ordner enthalten einige Dateien nicht):
  * css --- _Cascading Style Sheets_ ("Geschachtelte Stil Zettel") werden verwendet, um ein eigenes Design für die App zu definieren, wir nutzen aber die einfachere Methode, nur einzelne Werte in der ionic.app.scss anzupassen, siehe oben - erstmal ignorieren 
  * **img** --- _Images_ (Bilder), hier legst Du Bilder ab, die Du in der App nutzen möchtest
  * **js** --- _[[Javascript]]_ (ist der Name einer Programmier-Sprache), hier befindet sich ein Teil der Logik Deiner App
-    * **app.js** --- definiert die _Routes_ (Strecken), d.h. wie eine Seiten aufgerufen wird, welches _Template_ (Vorlage) angezeigt werden soll und welcher Controller für die Seite zuständig ist. **Wenn Du eine neue Seite einfügen möchtest, musst Du hier etwas ändern.**
+    * **app.js** --- definiert die _Routes_ (Verbindungen), d.h. wie eine Seiten aufgerufen wird, welches _Template_ (Vorlage) angezeigt werden soll und welcher Controller für die Seite zuständig ist. **Wenn Du eine neue Seite einfügen möchtest, musst Du hier etwas ändern.**
     * **controllers.js** --- beschreibt, welche Logik ausgeführt werden soll, wenn eine Seite aufgerufen wird. **Wenn Du das Verhalten Deiner Anwendung anpassen möchtest, musst Du hier etwas ändern.**
     * **services.js** --- wird benötigt, wenn man viel Logik schreiben muss, um zu beschreiben, was passiert - dann macht es Sinn, diese Logik in einen _Service_ (Dienst) auszulagern, damit der _Controller_ (_Steuerung_) übersichtlich bleibt
  * lib --- _libraries_ (Bibliotheken), Software von anderen Leuten, die Du benutzt - erstmal ignorieren
@@ -37,6 +37,30 @@ Mit dem Texteditor bearbeiten wir den Code. Der Vorteil eines Texteditors liegt 
 Als Texteditor kann man zum Beispiel [Sublime](http://www.sublimetext.com/) oder [Notepad++](https://notepad-plus-plus.org/) nutzen. Aber es geht auch der bereits installierte Texteditor des PCs.
 
 Mit der Konsole können wir die Git Befehle nutzen (siehe [[Versionskontrolle (Github)]]) und das Ionic CLI zum Bauen, Emulieren und Hochladen unserer App (siehe [[Emulieren von Smartphones]] [[Apps auf ein Smartphone laden]]). Die Konsole ist sehr mächtig, weil man viele Programme installieren kann, die einem beim Programmieren unterstützen. Anders als bei der IDE werden diese nicht beim Start geladen, sondern nur, wenn man sie braucht.
+
+# Wie hängt alles zusammen?
+
+Im Wesentlichen brauchst Du Dich nur auf folgende Dateien konzentrieren:
+* www/js/app.js
+* www/js/controller.js
+* www/templates/...
+* www/index.html
+
+
+# Aufgaben
+Egal, was Du machst, bring Dein Projekt unter [[Versionskontrolle (Github)]]
+
+Arbeitet zusammen! Zu zweit, zu dritt oder zu viert, mal zu zweit an einem PC, mal alleine an einem PC, sodass ihr euch gegenseitig helfen könnt, aber auch kleine Aufgaben alleine lösen könnt und versteht, wie man mit Git gemeinsam an einem Repository arbeiten kann.
+
+## Starte mit einem Fork von https://github.com/MilenaMMay/ionic-playground
+Forke von meinem Beispiel Projekt, füge mehr Funktionalität hinzu oder ändere sie. Denke daran, dass wenn Du die _Route_ (Verbindung) zu einer Seite löscht, dass Du auch das Template selbst löscht, damit Du keinen toten Code (_dead code_) in Deinem Projekt rumliegen lässt, der Dich später verwirrt.
+
+## Starte mit dem Ionic Creator
+Der Ionic Creator hilft beim visuellen Prototypen. Erstelle einen Prototyp und exportiere ihn, siehe [[Prototypen bauen]]. 
+Bevor Du jedoch weiterentwickeln kannst, solltest Du den generierten Code menschenlesbarer machen (_refactoren_, überarbeiten), d.h. teile die index.html in verschiedene Templates. Orientiere Dich dabei an der Struktur wie Du sie in meinem Beispiel Projekt oder einem Projekt, das mit der Ionic CLI erzeugt wurde, vorfindest.
+
+## Starte mit der Ionic CLI
+Wähle eines der drei Layouts und erzeuge ein neues App Gerüst, in das Du Deine eigenen Ideen einfließen lassen kannst. Denke daran, die Namen der Seiten zu ändern, wenn Du ihren Inhalt veränderst, sodass ihr Name für den Inhalt steht, damit der Code menschenlesbar bleibt.
 
 # Weiterführende Links
 * Ionic Concepts (Englisch): http://ionicframework.com/docs/concepts/structure.html
