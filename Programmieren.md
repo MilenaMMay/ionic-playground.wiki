@@ -2,7 +2,7 @@ wie man den Code des Prototyps in einem Texteditor anpasst und erweitert
 
 Sieh Dir die Ordner und Dateien in Deinem Projekt-Ordner an. 
 Vergleiche die Ordner,
-* die Du mit den Ionic Creator erstellt hast
+* die Du mit dem Ionic Creator erstellt hast
 * die Du mit der CLI (_Command Line Interface_, Kommandozeilenschnittstelle) erstellt hast 
 * den Du von meinem Github Repository geforkt hast
 
