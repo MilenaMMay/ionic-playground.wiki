@@ -22,6 +22,6 @@ Einleitung: [[Home]]<br>
 [[Design (CSS)]]<br>
 <br>
 **Cheat Sheets (Schummel-Zettel)**<br>
-[[Ionic Befehle]]
-[[Git Befehle]]
+[[Ionic Befehle]]<br>
+[[Git Befehle]]<br>
 [[Kommandozeilen-Befehle]]<br>
