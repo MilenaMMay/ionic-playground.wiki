@@ -9,25 +9,25 @@ Vergleiche die Ordner,
 Sie enhalten (manche Ordner enthalten einige Dateien nicht):
 
 * hooks --- Haken, hier kann man sich in die CLI Befehle einhängen, wenn der Standard nicht ausreicht - erstmal ignorieren
-* platforms, Plattformen, hier befindet sich Code, der dazu dient, die App für das jeweilige Gerät zu übersetzen - hier drin muss man nur etwas ändern, wenn der Standard nicht ausreicht - erstmal ignorieren
-* plugins, Zusatzprogramme, hier wird zusätzliche Software installiert, wenn man sie benötigt - erstmal ignorieren
-* **scss**, _Syntactic Cascading Style Sheets_ ("Syntaktische geschachtelte Stil Zettel"), werden verwendet, um das Design der Anwendung zu definieren
- * **ionic.app.scss**, in dieser Datei kannst Du die Werte von Farben und Schriftarten überschreiben, um das vorgegebene Design anzupassen, siehe auch [[CSS]]
-* **www**, _World Wide Web_, Weltweites Netz, also das Internet, in diesem Ordner befindet sich Deine App
- * css, _Cascading Style Sheets_ ("Geschachtelte Stil Zettel") werden verwendet, um ein eigenes Design für die App zu definieren, wir nutzen aber die einfachere Methode, nur einzelne Werte in der ionic.app.scss anzupassen, siehe oben - erstmal ignorieren 
- * **img**, _Images_ (Bilder), hier legst Du Bilder ab, die Du in der App nutzen möchtest
- * **js**, _Javascript_ (ist der Name einer Skript-Sprache), hier befindet sich ein Teil der Logik Deiner App
-  * **app.js** definiert die _Routes_ (Strecken), d.h. wie eine Seiten aufgerufen wird und welcher Controller für die Seite zuständig ist
-  * **controllers.js** beschreibt, was passieren soll, wenn eine Seite aufgerufen wird
-  * **services.js** wird benötigt, wenn man viel Logik schreiben muss, um zu beschreiben, was passiert - dann macht es Sinn, diese Logik in einen _Service_ (Dienst) auszulagern, damit der _Controller_ (_Steuerung_) übersichtlich bleibt
- * lib, _libraries_ (Bibliotheken), Software von anderen Leuten, die Du benutzt - erstmal ignorieren
- * templates, Vorlagen, 
-* README.md
-* bower.json
-* config.xml
-* gulpfile.js
-* ionic.project
-* package.json
+* platforms --- Plattformen, hier befindet sich Code, der dazu dient, die App für das jeweilige Gerät zu übersetzen - hier drin muss man nur etwas ändern, wenn der Standard nicht ausreicht - erstmal ignorieren
+* plugins --- Zusatzprogramme, hier wird zusätzliche Software installiert, wenn man sie benötigt - erstmal ignorieren
+* **scss** --- _Syntactic Cascading Style Sheets_ ("Syntaktische geschachtelte Stil Zettel"), werden verwendet, um das Design der Anwendung zu definieren
+ * **ionic.app.scss** --- in dieser Datei kannst Du die Werte von Farben und Schriftarten überschreiben, um das vorgegebene Design anzupassen, siehe auch [[CSS]]
+* **www** --- _World Wide Web_, Weltweites Netz, also das Internet, in diesem Ordner befindet sich Deine App
+ * css --- _Cascading Style Sheets_ ("Geschachtelte Stil Zettel") werden verwendet, um ein eigenes Design für die App zu definieren, wir nutzen aber die einfachere Methode, nur einzelne Werte in der ionic.app.scss anzupassen, siehe oben - erstmal ignorieren 
+ * **img** --- _Images_ (Bilder), hier legst Du Bilder ab, die Du in der App nutzen möchtest
+ * **js** --- _Javascript_ (ist der Name einer Skript-Sprache), hier befindet sich ein Teil der Logik Deiner App
+  * **app.js** --- definiert die _Routes_ (Strecken), d.h. wie eine Seiten aufgerufen wird und welcher Controller für die Seite zuständig ist
+  * **controllers.js** --- beschreibt, was passieren soll, wenn eine Seite aufgerufen wird
+  * **services.js** --- wird benötigt, wenn man viel Logik schreiben muss, um zu beschreiben, was passiert - dann macht es Sinn, diese Logik in einen _Service_ (Dienst) auszulagern, damit der _Controller_ (_Steuerung_) übersichtlich bleibt
+ * lib --- _libraries_ (Bibliotheken), Software von anderen Leuten, die Du benutzt - erstmal ignorieren
+ * templates --- Vorlagen, 
+* README.md ---
+* bower.json ---
+* config.xml ---
+* gulpfile.js ---
+* ionic.project ---
+* package.json ---
 
 # Weiterführende Links
 * Ionic Concepts (Englisch): http://ionicframework.com/docs/concepts/structure.html
