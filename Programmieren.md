@@ -27,5 +27,12 @@ Sie enhalten (manche Ordner enthalten einige Dateien nicht):
 * README.md --- Das Deckblatt Deiner Anwendung für Github. Es ist mit Markdown geschrieben, siehe [[Dokumentation (Wiki)]].
 * bower.json, config.xml, gulpfile.js, ionic.project, package.json --- sind Konfigurationsdateien - ignorieren
 
+# Entwicklungsumgebung
+Um zu programmieren, benötigst Du eine Entwicklungsumgebung. Es gibt IDEs, Integrated Development Environments, Integrierte Entwicklungsumgebungen, das sind spezielle Programme, die Dich beim Programmieren unterstützen.
+
+Wir benutzen aber nur einen Texteditor und die Konsole. Mit dem Texteditor bearbeiten wir den Code. Mit der Konsole können wir die Git Befehle nutzen (siehe [[Versionskontrolle (Github)]]) und das Ionic CLI zum Bauen, Emulieren und Hochladen unserer App (siehe [[Emulieren von Smartphones]] [[Apps auf ein Smartphone laden]]).
+
+Als Texteditor kann man zum Beispiel [Sublime](http://www.sublimetext.com/) oder [Notepad++](https://notepad-plus-plus.org/) nutzen. Aber es geht auch der bereits installierte Texteditor des PCs.
+
 # Weiterführende Links
 * Ionic Concepts (Englisch): http://ionicframework.com/docs/concepts/structure.html
