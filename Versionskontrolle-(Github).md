@@ -1,5 +1,5 @@
 
-**TODO Milena: Trennen: Git und Github - Aufsetzen von Ionic Projekten
+**TODO Milena: Trennen: Git und Github - Aufsetzen von Ionic Projekten**
 
 # Hintergrund
 
