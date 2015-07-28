@@ -9,8 +9,8 @@ Sieh Dir die Ordner und Dateien in Deinem Projekt-Ordner an.
  * **ionic.app.scss**, in dieser Datei kannst Du die Werte von Farben und Schriftarten überschreiben, um das vorgegebene Design anzupassen, siehe auch [[CSS]]
 * **www**, _World Wide Web_, Weltweites Netz, also das Internet, in diesem Ordner befindet sich die Logik Deiner App
  * css, _Cascading Style Sheets_ ("Geschachtelte Stil Zettel") werden verwendet, um ein eigenes Design für die App zu definieren, wir nutzen aber die einfachere Methode, nur einzelne Werte in der ionic.app.scss anzupassen, siehe oben - erstmal ignorieren 
- * img, _Images_, Bilder, hier legst Du Bilder ab, die Du in der App nutzen möchtest
- * js, _Javascript_, 
+ * **img**, _Images_, Bilder, hier legst Du Bilder ab, die Du in der App nutzen möchtest
+ * **js**, _Javascript_, 
  * lib
  * templates
 * README.md
