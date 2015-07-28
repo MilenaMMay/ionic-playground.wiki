@@ -16,10 +16,10 @@ Einleitung: [[Home]]<br>
 [[Dokumentation (Wiki)]]<br>
 [[Arbeitsmethodik (Kanban)]]<br>
 <br>
-**Software-Architektur**
-[[HTML]]<br>
-[[CSS]]<br>
-[[Javascript]]<br>
+**Software-Architektur**<br>
+[[Komponenten (HTML)]]<br>
+[[Verhalten (Javascript)]]<br>
+[[Design (CSS)]]<br>
 <br>
 **Cheat Sheets (Schummel-Zettel)**<br>
 [[Ionic Befehle]]
