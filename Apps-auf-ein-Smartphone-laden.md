@@ -1,3 +1,6 @@
+# Hintergrund
+App Stores, Apps manuell installieren für die Entwicklung, Ionic View...
+
 # Ionic View
 
 Installiere auf Deinem Smartphone oder Tablet "Ionic View": http://view.ionic.io/ (Android oder IOS)
