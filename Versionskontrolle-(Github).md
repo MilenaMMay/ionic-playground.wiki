@@ -44,7 +44,7 @@ Mit `cd [Name des Repositories]` wechselst Du in den Projekt-Ordner. Dieser steh
 1. Stelle sicher, dass Du alle [Vorbereitungen einmalig pro PC](https://github.com/MilenaMMay/ionic-playground/wiki/Emulieren-von-Smartphones#vorbereitung-einmalig-pro-pc) abgeschlossen hast
 2. Klicke im Ionic Creator auf "Export"
 3. Kopiere den zweiten Eintrag, der ungefähr so aussieht `ionic start [appName] creator:641a...` in die Zwischenablage
-4. Wechsele im Terminal in Deinen Projekt-Ordner
+4. Wechsele in der Konsole in Deinen Projekt-Ordner
 5. Führe den kopierten Befehl dort aus, wobei Du [appName] durch `temp` (temporär) ersetzt
 6. Mit `git status` siehst Du jetzt einen neuen Ordner temp in Deinem git Repository
 7. Du möchtest aber den Inhalt dieses Ordners direkt in Deinem Verzeichnis liegen haben, also führst Du<br>
