@@ -6,7 +6,7 @@ Einleitung: [[Home]]<br>
 [[Apps auf ein Smartphone laden]]<br>
 [[Programmieren]]<br>
 <br>
-**Anfangen**
+**Anfangen**<br>
 [[Starte mit einem Prototypen]]<br>
 [[Starte mit der Ionic CLI]]<br>
 [[Starte mit einem Beispiel-Projekt]]<br>
