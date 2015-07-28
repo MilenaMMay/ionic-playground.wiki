@@ -16,8 +16,12 @@ Einleitung: [[Home]]<br>
 [[Dokumentation (Wiki)]]<br>
 [[Arbeitsmethodik (Kanban)]]<br>
 <br>
-**Cheat Sheets (Schummel-Zettel)**<br>
-[[Kommandozeilen-Befehle]]<br>
+**Software-Architektur**
 [[HTML]]<br>
 [[CSS]]<br>
 [[Javascript]]<br>
+<br>
+**Cheat Sheets (Schummel-Zettel)**<br>
+[[Ionic Befehle]]
+[[Git Befehle]]
+[[Kommandozeilen-Befehle]]<br>
