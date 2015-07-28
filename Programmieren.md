@@ -51,6 +51,7 @@ Egal, was Du machst, bring Dein Projekt unter [[Versionskontrolle (Github)]].
 Arbeitet zusammen! Zu zweit, zu dritt oder zu viert, mal zu zweit an einem PC, mal alleine an einem PC, sodass ihr euch gegenseitig helfen könnt, aber auch kleine Aufgaben alleine lösen könnt und versteht, wie man mit Git gemeinsam an einem Repository arbeiten kann.
 
 Es gibt verschiedene Möglichkeiten, Deine eigene App anzufangen. Such Dir aus, welche Dir am besten gefällt:
+
 [[Starte mit einem Prototypen]]<br>
 [[Starte mit der Ionic CLI]]<br>
 [[Starte mit einem Beispiel-Projekt]]<br>
