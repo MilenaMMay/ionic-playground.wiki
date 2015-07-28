@@ -19,9 +19,9 @@ Sie enhalten (manche Ordner enthalten einige Dateien nicht):
  * css --- _Cascading Style Sheets_ ("Geschachtelte Stil Zettel") werden verwendet, um ein eigenes Design für die App zu definieren, wir nutzen aber die einfachere Methode, nur einzelne Werte in der ionic.app.scss anzupassen, siehe oben - erstmal ignorieren 
  * **img** --- _Images_ (Bilder), hier legst Du Bilder ab, die Du in der App nutzen möchtest
  * **js** --- _[[Javascript]]_ (ist der Name einer Programmier-Sprache), hier befindet sich ein Teil der Logik Deiner App
-  * **app.js** --- definiert die _Routes_ (Strecken), d.h. wie eine Seiten aufgerufen wird, welches _Template_ (Vorlage) angezeigt werden soll und welcher Controller für die Seite zuständig ist. **Wenn Du eine neue Seite einfügen möchtest, musst Du hier etwas ändern.**
-  * **controllers.js** --- beschreibt, welche Logik ausgeführt werden soll, wenn eine Seite aufgerufen wird. **Wenn Du das Verhalten Deiner Anwendung anpassen möchtest, musst Du hier etwas ändern.**
-  * **services.js** --- wird benötigt, wenn man viel Logik schreiben muss, um zu beschreiben, was passiert - dann macht es Sinn, diese Logik in einen _Service_ (Dienst) auszulagern, damit der _Controller_ (_Steuerung_) übersichtlich bleibt
+   * **app.js** --- definiert die _Routes_ (Strecken), d.h. wie eine Seiten aufgerufen wird, welches _Template_ (Vorlage) angezeigt werden soll und welcher Controller für die Seite zuständig ist. **Wenn Du eine neue Seite einfügen möchtest, musst Du hier etwas ändern.**
+   * **controllers.js** --- beschreibt, welche Logik ausgeführt werden soll, wenn eine Seite aufgerufen wird. **Wenn Du das Verhalten Deiner Anwendung anpassen möchtest, musst Du hier etwas ändern.**
+   * **services.js** --- wird benötigt, wenn man viel Logik schreiben muss, um zu beschreiben, was passiert - dann macht es Sinn, diese Logik in einen _Service_ (Dienst) auszulagern, damit der _Controller_ (_Steuerung_) übersichtlich bleibt
  * lib --- _libraries_ (Bibliotheken), Software von anderen Leuten, die Du benutzt - erstmal ignorieren
  * **templates** --- Vorlagen, hier befinden sich die einzelnen Seiten, sie sind in [[HTML]] geschrieben. **Wenn Du Deiner Anwendung  Komponenten hinzufügen oder wegnehmen möchtest, musst Du hier etwas ändern.**
 * README.md ---
