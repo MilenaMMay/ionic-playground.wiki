@@ -1,5 +1,7 @@
 wie man den Code des Prototyps in einem Texteditor anpasst und erweitert
 
+# Dateien
+
 Sieh Dir die Ordner und Dateien in Deinem Projekt-Ordner an. 
 Vergleiche die Ordner,
 * die Du mit dem Ionic Creator erstellt hast
