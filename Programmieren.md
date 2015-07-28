@@ -54,8 +54,9 @@ Arbeitet zusammen! Zu zweit, zu dritt oder zu viert, mal zu zweit an einem PC, m
 Forke von meinem [Beispiel Projekt](https://github.com/MilenaMMay/ionic-playground), füge mehr Funktionalität hinzu oder ändere sie. Denke daran, dass wenn Du die _Route_ (Verbindung) zu einer Seite löscht, dass Du auch das Template selbst löscht, damit Du keinen toten Code (_dead code_) in Deinem Projekt rumliegen lässt, der Dich später verwirrt.
 
 ## Starte mit dem Ionic Creator
-Der Ionic Creator hilft beim visuellen Prototypen. Erstelle einen Prototyp und exportiere ihn, siehe [[Prototypen bauen]]. 
-Bevor Du jedoch weiterentwickeln kannst, solltest Du den generierten Code menschenlesbarer machen (_refactoren_, überarbeiten), d.h. teile die index.html in verschiedene Templates. Orientiere Dich dabei an der Struktur wie Du sie in meinem Beispiel Projekt oder einem Projekt, das mit der Ionic CLI erzeugt wurde, vorfindest.
+Der Ionic Creator hilft beim visuellen Prototypen. Erstelle einen Prototyp und exportiere ihn, siehe [[Prototypen bauen]]. <br>
+Bevor Du jedoch weiterentwickeln kannst, solltest Du den generierten Code menschenlesbarer machen (_refactoren_, überarbeiten), d.h. teile die index.html in verschiedene Templates. Orientiere Dich dabei an der Struktur wie Du sie in meinem Beispiel Projekt oder einem Projekt, das mit der Ionic CLI erzeugt wurde, vorfindest.<br>
+Wenn die App anders aussieht als im Creator, kann es sein, dass Du einen Bug gefunden hast. Hier sind alle [bekannten Bugs des Ionic Creators](https://github.com/driftyco/ionic-creator-issues/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen++tab) gelistet.
 
 ## Starte mit der Ionic CLI
 Wähle eines der drei Layouts und erzeuge ein neues App Gerüst, in das Du Deine eigenen Ideen einfließen lassen kannst. Denke daran, die Namen der Seiten zu ändern, wenn Du ihren Inhalt veränderst, sodass ihr Name für den Inhalt steht, damit der Code menschenlesbar bleibt.
