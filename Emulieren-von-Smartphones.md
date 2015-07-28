@@ -15,13 +15,13 @@ Emulieren bedeutet Nachahmen, also tut ein Emulator so, als wäre er ein Smartph
 # Vorbereitung einmalig pro PC
 
 1. Du benötigst [node.js](https://nodejs.org/), eine Plattform, die von Ionic genutzt wird. Klicke auf _Install_ und folge der Anleitung.
-2. Du benötigst Apache Cordova, was Du mit dem _Node Package Manager_ (npm) installieren kannst. Öffne Dein _Terminal_ und tippe folgenden Befehl ein:<br>
+2. Du benötigst Apache Cordova, was Du mit dem _Node Package Manager_ (npm) installieren kannst. Öffne Deine Konsole und tippe folgenden Befehl ein:<br>
 `npm install -g cordova ionic`
 
 # Vorbereitung einmalig pro Projekt
 
 1. Du benötigst ein Ionic Projekt auf deinem PC. Folge der Anleitung unter [[Versionskontrolle (Github)]], um es zu erstellen.
-2. Öffne Dein Terminal und wechsle in den Ordner, der unter Versionskontrolle ist und Dein Ionic Projekt enthält (`cd [Ordnername]`, cd steht für _change directory_, d.h. Verzeichnis wechseln)
+2. Öffne Deine Konsole und wechsle in den Ordner, der unter Versionskontrolle ist und Dein Ionic Projekt enthält (`cd [Ordnername]`, cd steht für _change directory_, d.h. Verzeichnis wechseln)
 3. Verknüpfe Dein Projekt mit den Plattformen, für die Du den Emulator nutzen möchtest:
  1. Tippe <br>
 `cordova platform list`<br>
