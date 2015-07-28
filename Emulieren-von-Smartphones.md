@@ -44,4 +44,6 @@ wobei Du statt [platform] die gewünschte Plattform (android, ios) einträgst.
 
 # Weiterführende Links
 
-Indem Du die Befehle `ionic ...` ausgeführt hast, hast Du das Ionic CLI (Command Line Interface, Kommandozeilen-Schnittstelle) verwendet. Emulieren ist nur ein Teil der möglichen Befehle. Wenn Dich interessiert, was die Schnittstelle noch bereithält, findest Du die Dokumentation hier: http://ionicframework.com/docs/cli/
+Indem Du die Befehle `ionic ...` ausgeführt hast, hast Du das Ionic CLI (Command Line Interface, Kommandozeilen-Schnittstelle) verwendet. Emulieren ist nur ein Teil der möglichen Befehle. Wenn Dich interessiert, was die Schnittstelle noch bereithält, findest Du die Dokumentation hier (English): http://ionicframework.com/docs/cli/
+
+Wenn Du die Vorbereitung des PCs aufwändig findest, kann dieses Projekt für Dich interessant sein (Englisch): http://blog.ionic.io/ionic-vagrant-android/
