@@ -7,7 +7,7 @@ Installiere auf Deinem Smartphone oder Tablet "Ionic View": http://view.ionic.io
 
 Logge Dich mit Deinem Ionic Account ein. Du hast noch keine Apps ("Whoa! No apps yet?").
 
-Gehe mit dem Terminal in Deinen Projekt-Ordner und tippe<br>
+Gehe mit der Konsole in Deinen Projekt-Ordner und tippe<br>
 `ionic upload`
 
 Damit gibst Du die App für Dich für Ionic View frei. Du musst Dich mit Deinem Benutzernamen und Passwort authentifizieren.
