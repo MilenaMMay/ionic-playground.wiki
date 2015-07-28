@@ -59,3 +59,4 @@ Es gibt verschiedene Möglichkeiten, Deine eigene App anzufangen. Such Dir aus, 
 # Weiterführende Links
 * Ionic Documentation (Englisch): http://ionicframework.com/docs/
 * Ionic Concepts (Englisch): http://ionicframework.com/docs/concepts/structure.html
+* Ionic Examples (Englisch): http://codepen.io/ionic/public-list/
