@@ -52,9 +52,9 @@ Arbeitet zusammen! Zu zweit, zu dritt oder zu viert, mal zu zweit an einem PC, m
 
 Es gibt verschiedene Möglichkeiten, Deine eigene App anzufangen. Such Dir aus, welche Dir am besten gefällt:
 
-[[Starte mit einem Prototypen]]<br>
-[[Starte mit der Ionic CLI]]<br>
-[[Starte mit einem Beispiel-Projekt]]<br>
+* [[Starte mit einem Prototypen]]
+* [[Starte mit der Ionic CLI]]
+* [[Starte mit einem Beispiel-Projekt]]
 
 # Weiterführende Links
 * Ionic Concepts (Englisch): http://ionicframework.com/docs/concepts/structure.html
