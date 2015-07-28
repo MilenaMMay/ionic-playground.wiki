@@ -8,7 +8,7 @@ Vergleiche die Ordner,
 
 Sie enhalten (manche Ordner enthalten einige Dateien nicht):
 
-* hooks, Haken, hier kann man sich in die CLI Befehle einhängen, wenn der Standard nicht ausreicht - erstmal ignorieren
+* hooks --- Haken, hier kann man sich in die CLI Befehle einhängen, wenn der Standard nicht ausreicht - erstmal ignorieren
 * platforms, Plattformen, hier befindet sich Code, der dazu dient, die App für das jeweilige Gerät zu übersetzen - hier drin muss man nur etwas ändern, wenn der Standard nicht ausreicht - erstmal ignorieren
 * plugins, Zusatzprogramme, hier wird zusätzliche Software installiert, wenn man sie benötigt - erstmal ignorieren
 * **scss**, _Syntactic Cascading Style Sheets_ ("Syntaktische geschachtelte Stil Zettel"), werden verwendet, um das Design der Anwendung zu definieren
