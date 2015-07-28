@@ -2,7 +2,8 @@ Dieses Projekt dient dazu, erste Schritte mit [Ionic](http://ionicframework.com/
 * wie man den [Ionic Creator](https://creator.ionic.io/) verwendet, um Prototypen zu bauen
 * wie man das [Ionic Command Line Interface](http://ionicframework.com/docs/cli/) nutzt, um Android oder IOS zu emulieren
 * wie man eine Ionic App auf ein Android oder IOS Gerät lädt
-* wie man den Code des Prototyps in einem Texteditor anpasst und erweitert
+* wie man sich im Code eines Ionic Projekts zurechtfindet
+* und ihn anpasst und erweitert
 
 Nebenbei sollen weitere Fähigkeiten aus dem Bereich der Software-Entwicklung vermittelt werden:
 * Zusammenarbeit an den gleichen Dateien über ein Versionskontrollsystem
