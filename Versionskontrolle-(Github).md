@@ -49,7 +49,7 @@ Mit `cd [Name des Repositories]` wechselst Du in den Projekt-Ordner. Dieser steh
 6. Mit `git status` siehst Du jetzt einen neuen Ordner temp in Deinem git Repository
 7. Du möchtest aber den Inhalt dieses Ordners direkt in Deinem Verzeichnis liegen haben, also führst Du<br>
 `{local dir="[Name des Repositories]"; cd .. && mv $dir/$dir/* $dir && rm -r $dir/$dir && cd $dir}` (Mac oder Linux)<br>
-`cd .. && move [Name des Repositories]/temp/* [Name des Repositories] && del [Name des Repositories]/temp`  (Windows)<br>
+`cd .. && move [Name des Repositories]/temp/* [Name des Repositories] && del [Name des Repositories]/temp`  (Windows, **TODO Milena: noch nicht ausprobiert**)<br>
 aus. Siehe auch [[Kommandozeilen-Befehle]]
 8. Wechsle danach wieder in den Projekt-Ordner
 
