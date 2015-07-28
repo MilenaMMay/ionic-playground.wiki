@@ -23,13 +23,9 @@ Sie enhalten (manche Ordner enthalten einige Dateien nicht):
     * **controllers.js** --- beschreibt, welche Logik ausgeführt werden soll, wenn eine Seite aufgerufen wird. **Wenn Du das Verhalten Deiner Anwendung anpassen möchtest, musst Du hier etwas ändern.**
     * **services.js** --- wird benötigt, wenn man viel Logik schreiben muss, um zu beschreiben, was passiert - dann macht es Sinn, diese Logik in einen _Service_ (Dienst) auszulagern, damit der _Controller_ (_Steuerung_) übersichtlich bleibt
  * lib --- _libraries_ (Bibliotheken), Software von anderen Leuten, die Du benutzt - erstmal ignorieren
- * **templates** --- Vorlagen, hier befinden sich die einzelnen Seiten, sie sind in [[HTML]] geschrieben. **Wenn Du Deiner Anwendung  Komponenten hinzufügen oder wegnehmen möchtest, musst Du hier etwas ändern.**
-* README.md ---
-* bower.json ---
-* config.xml ---
-* gulpfile.js ---
-* ionic.project ---
-* package.json ---
+ * **templates** --- Vorlagen, hier befinden sich die einzelnen Seiten, sie sind in [[HTML]] geschrieben. **Wenn Du auf den Seiten Deiner Anwendung  Komponenten hinzufügen oder wegnehmen möchtest, musst Du hier etwas ändern.**
+* README.md --- Das Deckblatt Deiner Anwendung für Github. Es ist mit Markdown geschrieben, siehe [[Dokumentation (Wiki)]].
+* bower.json, config.xml, gulpfile.js, ionic.project, package.json --- sind Konfigurationsdateien - ignorieren
 
 # Weiterführende Links
 * Ionic Concepts (Englisch): http://ionicframework.com/docs/concepts/structure.html
