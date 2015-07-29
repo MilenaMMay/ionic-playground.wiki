@@ -6,7 +6,21 @@ Lerne: Controller, Submit, Redirect
 
 **TODO Milena: Schritt für Schritt Anleitung**
 
+# Arbeite mit Parametern
+
+Lerne: Request Parameters
+
+**TODO Milena**
+
+# Lade Daten von einem Service
+
+Lerne: Service, der Random Infos ausgibt, z.B. Bilder
+
+**TODO Milena**
+
 # Schicke ein Formular ab
+
+Lerne: Query Parameters, Speichern von Infos im Service, ein bisschen REST
 
 **TODO Milena**
 
