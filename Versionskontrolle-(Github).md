@@ -92,7 +92,7 @@ Wenn Du zu öffentlichen Repositories von Menschen beitragen möchtest, die Du n
 `git add .` fügt alle Änderungen der _Stage_ hinzu.
 
 ### Commit (Übergeben)
-`git commit -m "[Commit Message]"` führt einen Commit durch, wobei die [Commit Message] kurz erklären soll, was und warum es geändert wurde. Die Änderungen sind jetzt gebündelt, aber noch nicht hochgeladen.
+`git commit -m "[Commit Message]"` bündelt die Änderungen, die in der Stage sind, in einen Commit, wobei die [Commit Message] kurz erklären soll, was und warum es geändert wurde. Die Änderungen sind jetzt gebündelt, aber noch nicht hochgeladen.
 
 ### Pull (Ziehen, Holen)
 Bevor man die eigenen Änderungen hochlädt, sollte man `git pull --rebase` ausführen. Damit lädt man den aktuellen Stand des Repositories herunter. _Rebase_ bedeutet "eine neue Basis setzen" und bewirkt, dass der _Commit_, den man noch hochladen möchte, den Änderungen, die bereits hochgeladen sind, nachgestellt wird. Manchmal passieren beim _Pullen_ _Merge_-Konflikte (_Merge_, Zusammenführen), weil jemand anderes die gleiche Zeile verändert hat wie man selbst. Diese muss man auflösen, bevor man die eigenen Änderungen hochlädt.
