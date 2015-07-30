@@ -35,7 +35,7 @@ Lerne: Service, der Random Infos ausgibt, z.B. Bilder auf der der hello Seite
 
 # Schicke ein Formular ab
 
-Lerne: Query Parameters, Speichern von Infos im Service, ein bisschen REST
+Lerne: Request Parameters, Speichern von Infos im Service, ein bisschen REST
 
 # Füge Tabs hinzu
 
