@@ -19,9 +19,11 @@ Lerne: Controller, Submit, Redirect
 
 **TODO Milena: Schritt für Schritt Anleitung**
 
-# Arbeite mit Parametern
+# Arbeite mit Variablen
 
-Lerne: Request Parameters
+Lerne: Variablen und ng-forms
+
+Siehe [Commit](https://github.com/MilenaMMay/ionic-playground/commit/6771220dd6a2fa27251b4c672f11d0e3cb7a0de5).
 
 **TODO Milena**
 
