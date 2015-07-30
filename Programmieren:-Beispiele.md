@@ -17,6 +17,8 @@ In meiner Beispiel-Anwendung, die ich mit dem Ionic Creator erstellt habe, werde
 Bedenke, dass Du die Bilder veröffentlichst, wenn Du Deine App über ein öffentliches Github Repository verwaltest. Nimm deshalb keine privaten Fotos, von denen Du nicht möchtest, dass die ganze Welt sie sehen und teilen darf. Nimm auch keine von irgendwo aus dem Internet (z.B. Google Bildersuche), weil diese wahrscheinlich urheberrechtlich geschützt sind und Du eine Straftat begehst, wenn Du sie in Deiner eigenen App benutzt. <br>
 Es gibt Bilder, die öffentlich und frei nutzbar sind (_Open Picture Galleries_, öffentliche Bilder Galerien), diese darfst Du nutzen, z.B. von http://lorempixel.com/. Mit http://lorempixel.com/100/100/ habe ich meine Bilder generiert und dann im Ordner  `www/img` abgespeichert.
 
+Hier findest Du den [Commit](https://github.com/MilenaMMay/ionic-playground/commit/ed719d3ccb31a191d4d5fd1de7279d03ec3d8362).
+
 # Arbeite mit Parametern
 
 Lerne: Request Parameters
