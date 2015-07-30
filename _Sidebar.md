@@ -25,4 +25,5 @@ Einleitung: [[Home]]<br>
 **Cheat Sheets (Schummel-Zettel)**<br>
 [[Ionic Befehle]]<br>
 [[Git Befehle]]<br>
+[[Programmier Begriffe]]<br>
 [[Kommandozeilen-Befehle]]<br>
