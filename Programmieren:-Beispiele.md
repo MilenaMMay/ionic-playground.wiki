@@ -2,14 +2,6 @@ Du musst die Beispiele nicht der Reihe nach abarbeiten und auch nicht alle selbs
 
 Mache nicht alles nur nach. Wenn Du das Prinzip des Beispiels verstanden hast, übertrage es auf Deine Anwendung - mache es ähnlich, aber gib Deiner Anwendung ein anderes Verhalten und Aussehen.
 
-# Füge einen Controller ein
-
-Siehe hierzu auch [diesen Commit](https://github.com/MilenaMMay/ionic-playground/commit/8ae3d69769dc50eada3370d33454a380b0591ea4#diff-ab469c2203f00940178ab4d78eacaad6).
-
-Lerne: Controller, Submit, Redirect
-
-**TODO Milena: Schritt für Schritt Anleitung**
-
 # Zeige ein Bild an
 
 In meiner Beispiel-Anwendung, die ich mit dem Ionic Creator erstellt habe, werden Bilder referenziert, die nicht existieren. Erstelle Dir einen Ordner `img` im `www` Ordner und lege dort Bilder für Deine App ab.
@@ -18,6 +10,14 @@ Bedenke, dass Du die Bilder veröffentlichst, wenn Du Deine App über ein öffen
 Es gibt Bilder, die öffentlich und frei nutzbar sind (_Open Picture Galleries_, öffentliche Bilder Galerien), diese darfst Du nutzen, z.B. von http://lorempixel.com/. Mit http://lorempixel.com/100/100/ habe ich meine Bilder generiert und dann im Ordner  `www/img` abgespeichert.
 
 Hier findest Du den [Commit](https://github.com/MilenaMMay/ionic-playground/commit/ed719d3ccb31a191d4d5fd1de7279d03ec3d8362).
+
+# Füge einen Controller ein
+
+Siehe hierzu auch [diesen Commit](https://github.com/MilenaMMay/ionic-playground/commit/8ae3d69769dc50eada3370d33454a380b0591ea4#diff-ab469c2203f00940178ab4d78eacaad6).
+
+Lerne: Controller, Submit, Redirect
+
+**TODO Milena: Schritt für Schritt Anleitung**
 
 # Arbeite mit Parametern
 
