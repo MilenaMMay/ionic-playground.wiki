@@ -31,7 +31,7 @@ Wenn Du diese Änderungen bei Dir ausgeführt hast, ist Dir vielleicht ein Fehle
 
 # Lade Daten von einem Service
 
-Lerne: Service, der Random Infos ausgibt, z.B. Bilder auf der der hello Seite
+Lerne: Service, der Random Infos ausgibt, z.B. Bilder auf der der hello Seite, Kontrollstruktur if-else
 
 https://github.com/MilenaMMay/ionic-playground/commit/8f0f1c7c66dae36da588e80a877141efc658f14e
 
