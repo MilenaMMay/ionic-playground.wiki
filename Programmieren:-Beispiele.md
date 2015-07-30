@@ -1,3 +1,7 @@
+Du musst die Beispiele nicht der Reihe nach abarbeiten und auch nicht alle selbst machen. Aber wenn Du etwas in einem späteren Beispiel schwer verständlich findest, sieh Dir die Beispiele darüber an: Die ersten Beispiele erklären manche Sachen im Detail, die spätere Beispiele nur kurz erwähnen.
+
+Mache nicht alles nur nach. Wenn Du das Prinzip des Beispiels verstanden hast, übertrage es auf Deine Anwendung - mache es ähnlich, aber gib Deiner Anwendung ein anderes Verhalten und Aussehen.
+
 # Füge einen Controller ein
 
 Siehe hierzu auch [diesen Commit](https://github.com/MilenaMMay/ionic-playground/commit/8ae3d69769dc50eada3370d33454a380b0591ea4#diff-ab469c2203f00940178ab4d78eacaad6).
