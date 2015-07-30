@@ -6,6 +6,13 @@ Lerne: Controller, Submit, Redirect
 
 **TODO Milena: Schritt für Schritt Anleitung**
 
+# Zeige ein Bild an
+
+In meiner Beispiel-Anwendung, die ich mit dem Ionic Creator erstellt habe, werden Bilder referenziert, die nicht existieren. Erstelle Dir einen Ordner `img` im `www` Ordner und lege dort Bilder für Deine App ab.
+
+Bedenke, dass Du die Bilder veröffentlichst, wenn Du Deine App über ein öffentliches Github Repository verwaltest. Nimm deshalb keine privaten Fotos, von denen Du nicht möchtest, dass die ganze Welt sie sehen und teilen darf. Nimm auch keine von irgendwo aus dem Internet (z.B. Google Bildersuche), weil diese wahrscheinlich urheberrechtlich geschützt sind und Du eine Straftat begehst, wenn Du sie in Deiner eigenen App benutzt. <br>
+Es gibt Bilder, die öffentlich und frei nutzbar sind (_Open Picture Galleries_, öffentliche Bilder Galerien), diese darfst Du nutzen, z.B. von http://lorempixel.com/. Mit http://lorempixel.com/100/100/ habe ich meine Bilder generiert und dann im Ordner  `www/img` abgespeichert.
+
 # Arbeite mit Parametern
 
 Lerne: Request Parameters
@@ -14,13 +21,21 @@ Lerne: Request Parameters
 
 # Lade Daten von einem Service
 
-Lerne: Service, der Random Infos ausgibt, z.B. Bilder
+Lerne: Service, der Random Infos ausgibt, z.B. Bilder auf der der hello Seite
 
 **TODO Milena**
 
 # Schicke ein Formular ab
 
 Lerne: Query Parameters, Speichern von Infos im Service, ein bisschen REST
+
+# Füge Tabs hinzu
+
+
+
+# Füge eine Sidebar hinzu
+
+
 
 **TODO Milena**
 
