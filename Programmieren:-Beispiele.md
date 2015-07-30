@@ -25,6 +25,8 @@ Lerne: Variablen und ng-forms
 
 Siehe [Commit](https://github.com/MilenaMMay/ionic-playground/commit/6771220dd6a2fa27251b4c672f11d0e3cb7a0de5).
 
+Wenn Du diese Änderungen bei Dir ausgeführt hast, ist Dir vielleicht ein Fehler aufgefallen: https://github.com/MilenaMMay/ionic-playground/commit/488258dc552e7ad488310f407ddb87174cdbe9a9
+
 **TODO Milena**
 
 # Lade Daten von einem Service
