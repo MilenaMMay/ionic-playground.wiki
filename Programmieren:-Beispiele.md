@@ -41,6 +41,9 @@ https://github.com/MilenaMMay/ionic-playground/commit/8f0f1c7c66dae36da588e80a87
 
 Lerne: Request Parameters, Speichern von Infos im Service, ein bisschen REST
 
+Local Storage:
+http://www.mediaevent.de/javascript/local-storage.html
+
 # Füge Tabs hinzu
 
 
