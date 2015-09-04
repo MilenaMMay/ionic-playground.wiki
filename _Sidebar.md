@@ -28,6 +28,6 @@ Einleitung: [[Home]]<br>
 [[Programmier Begriffe]]<br>
 [[Kommandozeilen-Befehle]]<br>
 <br>
-**Einmaliges Aufsetzen des Projekts**<br>
+**Einmaliges Setup**<br>
 [[Mac Setup]]<br>
 [[Windows Setup]]<br>
