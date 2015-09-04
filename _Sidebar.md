@@ -2,6 +2,7 @@ Einleitung: [[Home]]<br>
 <br>
 **Apps entwickeln mit Ionic**<br>
 [[Prototypen bauen]]<br>
+[[Ausführen der App im Browser]]<br>
 [[Emulieren von Smartphones]]<br>
 [[Apps auf ein Smartphone laden]]<br>
 [[Programmieren: Einstieg]]<br>
