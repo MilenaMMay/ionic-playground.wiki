@@ -1,5 +1,3 @@
-**TODO Milena: Organisation eines Teams mit Kanban**
-
 # Hintergrund
 
 Kanban ist japanisch und bedeutet Karte. Das System wurde ursprünglich von Toyota entwickelt, um ihre Automobilproduktion zu verbessern.
