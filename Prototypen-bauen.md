@@ -1,7 +1,7 @@
 Gehe auf https://creator.ionic.io und lege dir einen Account an.
 
 Erstelle ein neues Projekt (_new project_) mit einer leeren Startseite (_blank starter page_).
-**Wichtig:** Gib für die Page eine Routing URL `/` an. Sonst kannst Du keine Seiten verknüpfen.
+**Wichtig:** Gib für die Page die Routing URL `/` an. Sonst kannst Du keine Seiten verknüpfen.
 
 Per _Drag and Drop_ (Ziehen und Loslassen) kannst du Komponenten (_Components_) auf deiner Seite (_Page_) platzieren.
 
