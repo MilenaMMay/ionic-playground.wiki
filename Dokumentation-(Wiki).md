@@ -1,1 +1,3 @@
-Teilen von Informationen über ein Wiki
+TODO 
+* Teilen von Informationen über ein Wiki
+* Markdown Syntax
