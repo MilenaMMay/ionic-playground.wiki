@@ -1,6 +1,7 @@
 Gehe auf https://creator.ionic.io und lege dir einen Account an.
 
 Erstelle ein neues Projekt (_new project_) mit einer leeren Startseite (_blank starter page_).
+**Wichtig:** Gib für die Page eine Routing URL `/` an. Sonst kannst Du keine Seiten verknüpfen.
 
 Per _Drag and Drop_ (Ziehen und Loslassen) kannst du Komponenten (_Components_) auf deiner Seite (_Page_) platzieren.
 
@@ -34,5 +35,3 @@ Beachte, dass nicht alle Komponenten direkt auf der Seite liegen dürfen. Manche
 * _Items_ können nur in einer Liste (_List_) verwendet werden, also _Item Divider_, _Item_ und _Item Thumbnail_.
 
 Mit dem _Toggle_ im Ionic Creator _Edit_ / _Test_ (Bearbeiten / Ausprobieren) kannst Du in den _Test_-Modus schalten und dort deine App ausprobieren. Das ist bereits die Emulation eines Smartphones im Browser, siehe auch [[Emulieren von Smartphones]].
-
-**Achtung:** Die Performance des Ionic Creators ist manchmal schlecht. Es kann sein, dass man keine Möglichkeiten hat, Seiten zu verknüpfen, obwohl man verschiedene Seiten angelegt hat. Da hilft nur: Geduld, nochmal laden, später nochmal probieren.
