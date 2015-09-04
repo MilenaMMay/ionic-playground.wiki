@@ -12,6 +12,8 @@ Damit Du eine Aufgabe zügig beendest, ist es wichtig, dass Du Dich darauf konze
 Das einfachste Kanban-Board sieht so aus:
 
 | _To Do_ (Zu Tun) | _Doing_ (In Bearbeitung) | _Done_ (Fertig) |
+|---|---|---|
+|...|...|...|
 
 Ein Kanban Board liest man von rechts nach links: Zunächst betrachtet man die fertigen Aufgaben, um festzustellen, wie schnell man vorankommt. Dann sieht man sich die Aufgaben an, die in _Doing_ sind, um sich ins Gedächtnis zu rufen, auf welche Aufgabe man sich konzentriert. Erst wenn in _Doing_ keine _Tasks_ (Aufgaben) mehr sind, sieht man sich die _Tasks_ in _To Do_ an und entscheidet, welche Aufgabe man als nächstes anfängt.
 
