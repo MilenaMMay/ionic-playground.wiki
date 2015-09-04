@@ -7,3 +7,5 @@
 `ionic serve` startet das Projekt im Browser
 
 `ionic upload` lädt das Projekt zu Ionic View hoch
+
+`ionic --help` listet alle möglichen Befehle auf
