@@ -11,7 +11,7 @@ Wenn die App anders aussieht als im Creator, kann es sein, dass Du einen Bug gef
 1. Wechsle in Deinen Projekt-Ordner: `cd [appName]`
 
 ## Unter Versionskontrolle bringen
-
+Bevor Du Deinen Code änderst, ist es sinnvoll, ihn [[Versionskontrolle (Github)]] zu bringen, damit Du Deine Änderungen nachvollziehen und ggf. rückgängig machen kannst.
 
 ## Refactoring (Überarbeiten)
 
