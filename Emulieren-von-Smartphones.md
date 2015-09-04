@@ -12,12 +12,6 @@ Ionic benutzt [Apache Cordova](https://cordova.apache.org/), eine Software, die 
 Diese App funktioniert allerdings nur auf Smartphones, nicht auf einem PC, weil dieser wieder eine andere Hardware verwendet als die Smartphones. Um unsere App am PC auszuprobieren, benötigen wir einen Emulator.
 Emulieren bedeutet Nachahmen, also tut ein Emulator so, als wäre er ein Smartphone und zwar ein ganz bestimmtes. Wenn man wissen möchte, wie die App mit einem Android oder einem IOS Smartphone aussieht, kann man auch den Emulator nutzen, falls man kein echtes Gerät hat.
 
-# Vorbereitung einmalig pro PC
-
-1. Du benötigst [node.js](https://nodejs.org/), eine Plattform, die von Ionic genutzt wird. Klicke auf _Install_ und folge der Anleitung.
-2. Du benötigst Apache Cordova, was Du mit dem _Node Package Manager_ (npm) installieren kannst. Öffne Deine Konsole und tippe folgenden Befehl ein:<br>
-`npm install -g cordova ionic`
-
 # Vorbereitung einmalig pro Projekt
 
 1. Du benötigst ein Ionic Projekt auf deinem PC. Folge der Anleitung unter [[Versionskontrolle (Github)]], um es zu erstellen.
