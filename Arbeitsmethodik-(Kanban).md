@@ -19,6 +19,8 @@ Ein Kanban Board liest man von rechts nach links: Zunächst betrachtet man die f
 
 Diese Entscheidung ist am einfachsten, wenn man die _Tasks_ priorisiert, d.h. nach Wichtigkeit sortiert. Die wichtigsten Aufgaben stehen ganz oben in der _To Do_ Liste, die unwichtigsten ganz unten. Ist eine _To Do_ Liste priorisiert, nimmt man einfach die oberste Aufgabe, wenn man eine neue anfängt.
 
+Wenn die Bearbeitung der Aufgaben immer einem bestimmten Muster folgt, kann man die Spalte _Doing_ auch in mehrere Spalten aufteilen.
+
 # Kanban für Dich
 
 Zum Beispiel kannst Du das Abarbeiten der [[Programmieren: Beispiele]] mit Kanban organisieren. Baue Dir - analog mit Zetteln oder digital mit Trello - so ein Board:
