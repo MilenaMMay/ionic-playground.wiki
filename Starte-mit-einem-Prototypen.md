@@ -1,5 +1,20 @@
 Der Ionic Creator hilft beim visuellen Prototypen. Erstelle einen Prototyp und exportiere ihn, siehe [[Prototypen bauen]].
 
+
+### Ein mit dem Ionic Creator erstelltes Projekt importieren
+1. Stelle sicher, dass Du alle [Vorbereitungen einmalig pro PC](https://github.com/MilenaMMay/ionic-playground/wiki/Emulieren-von-Smartphones#vorbereitung-einmalig-pro-pc) abgeschlossen hast
+2. Klicke im Ionic Creator auf "Export"
+3. Kopiere den zweiten Eintrag, der ungefähr so aussieht `ionic start [appName] creator:641a...` in die Zwischenablage
+4. Wechsele in der Konsole in Deinen Projekt-Ordner
+5. Führe den kopierten Befehl dort aus, wobei Du [appName] durch `temp` (temporär) ersetzt
+6. Mit `git status` siehst Du jetzt einen neuen Ordner temp in Deinem git Repository
+7. Du möchtest aber den Inhalt dieses Ordners direkt in Deinem Verzeichnis liegen haben, also führst Du<br>
+`{local dir="[Name des Repositories]"; cd .. && mv $dir/$dir/* $dir && rm -r $dir/$dir && cd $dir}` (Mac oder Linux)<br>
+`cd .. && move [Name des Repositories]/temp/* [Name des Repositories] && del [Name des Repositories]/temp`  (Windows, **TODO Milena: noch nicht ausprobiert**)<br>
+aus. Siehe auch [[Kommandozeilen-Befehle]]
+8. Wechsle danach wieder in den Projekt-Ordner
+
+
 Bevor Du jedoch weiterentwickeln kannst, solltest Du den generierten Code menschenlesbarer machen (_refactoren_, überarbeiten). Orientiere Dich dabei an der Struktur wie Du sie in meinem Beispiel Projekt oder einem Projekt, das mit der Ionic CLI erzeugt wurde, vorfindest.
 
 In den nächsten Schritten erkläre ich, wie ich ein Ionic Creator Projekt refactored habe. Das Wichtigste beim Programmieren ist, dass man kleine Schritte macht und nach jedem Schritt testet, ob die Software noch funktioniert, d.h. einmal den Emulator (`ionic build` und `ionic emulate`) ausführt und die App ausprobiert.
