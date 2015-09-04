@@ -27,3 +27,7 @@ Einleitung: [[Home]]<br>
 [[Git Befehle]]<br>
 [[Programmier Begriffe]]<br>
 [[Kommandozeilen-Befehle]]<br>
+<br>
+**Einmaliges Aufsetzen des Projekts**<br>
+[[Mac Setup]]<br>
+[[Windows Setup]]<br>
