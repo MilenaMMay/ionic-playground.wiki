@@ -15,3 +15,6 @@ Wähle eines der drei Layouts und erzeuge ein neues App Gerüst, in das Du Deine
 `cd .. && move [Name des Repositories]/temp/* [Name des Repositories] && del [Name des Repositories]/temp`  (Windows)<br>
 aus. Siehe auch [[Kommandozeilen-Befehle]]
 6. Wechsle danach wieder in den Projekt-Ordner
+
+## Unter Versionskontrolle bringen
+Bevor Du Deinen Code änderst, ist es sinnvoll, ihn [[Versionskontrolle (Github)]] zu bringen, damit Du Deine Änderungen nachvollziehen und ggf. rückgängig machen kannst.
