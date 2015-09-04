@@ -27,7 +27,7 @@ Einleitung: [[Home]]<br>
 [[Ionic Befehle]]<br>
 [[Git Befehle]]<br>
 [[Programmier Begriffe]]<br>
-[[Tastaturkürzel / Keyboard Shortcuts]]<br>
+[[Tastaturkürzel]]<br>
 [[Kommandozeilen-Befehle]]<br>
 <br>
 **Einmaliges Setup**<br>
