@@ -7,13 +7,13 @@ Auf der Tastatur gibt es Meta-Tasten, die nur in Kombination mit anderen Tasten 
 * Cmd (Command) / Befehl, gibt es nur bei Mac
 * Windows-Taste, gibt es nur bei Windows
 
-| Befehl | Windows | Mac | Linux
-|---|---|---|
-| Kopieren (_Copy_) | Ctrl / Strg `c` | Cmd `c` | Ctrl / Strg `c`
-| Ausschneiden (_Cut_) | Ctrl / Strg `x` | Cmd `x` | Ctrl / Strg `x`
-| Einfügen (_Paste_) | Ctrl / Strg `v` | Cmd `v` | Ctrl / Strg `v`
-| Alles auswählen (_Select all_) | Ctrl / Strg `a` | Cmd `a` | Ctrl / Strg `a`
-||||
+| Befehl | Windows | Mac | Linux |
+|---|---|---|--- |
+| Kopieren (_Copy_) | Ctrl / Strg `c` | Cmd `c` | Ctrl / Strg `c` |
+| Ausschneiden (_Cut_) | Ctrl / Strg `x` | Cmd `x` | Ctrl / Strg `x` |
+| Einfügen (_Paste_) | Ctrl / Strg `v` | Cmd `v` | Ctrl / Strg `v` |
+| Alles auswählen (_Select all_) | Ctrl / Strg `a` | Cmd `a` | Ctrl / Strg `a` |
+|||||
 
 Siehe auch:
 [Windows](http://windows.microsoft.com/en-ph/windows7/20-pc-shortcuts)
