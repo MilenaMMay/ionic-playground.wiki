@@ -1,6 +1,3 @@
-
-**TODO Milena: Trennen: Git und Github - Aufsetzen von Ionic Projekten**
-
 # Hintergrund
 
 Du kennst das bestimmt, wenn Du einen Text schreibst oder schon mal programmiert hast: Du machst einen dummen Fehler, löscht aus Versehen etwas oder aus Absicht und stellst erst einige Zeit später fest, dass Du diesen Abschnitt der Datei doch gebrauchen kannst, aber mit "Rückgängig machen" lässt sich das Verlorene nicht wieder herstellen. Oder Du arbeitest an verschiedenen PCs oder mit anderen Leuten zusammen an der gleichen Datei und schickst jede neue Version per Email hin und her.
