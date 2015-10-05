@@ -11,7 +11,7 @@ Die Komponenten heißen:
 * **_Card_**, Karte, optisch abgehobene Komponente mit _Header_ (Kopfzeile) und _Footer_ (Fußzeile)
 * **_Heading_**, Überschrift, größer als normaler Text
 * **_Html_**, _HyperText Markup Language_, "Übertext-Auszeichnungssprache", bietet die Möglichkeit, HTML-Schnipsel einzufügen, führt erstmal zu weit, darf aber ausprobiert werden, siehe auch [[HTML]]
-* **_Image_**, Bild, benötigt eine URL als Quelle (_Image src_, _src_ steht für _source_ = Quelle), wenn du ein öffentliches Bild braucht, nutze http://lorempixel.com
+* **_Image_**, Bild, benötigt eine URL als Quelle (_Image src_, _src_ steht für _source_ = Quelle), wenn du ein öffentliches Bild braucht, nutze http://openphoto.net/
 * **_List_**, Liste, enthält Elemente (_Items_)
 * **_Markdown_**, bietet ähnlich wie die _Html_ Komponente die Möglichkeit, einen Text-Bereich freier zu gestalten, mit der _Markdown_ Sprache, siehe hierzu [[Dokumentation (Wiki)]]
 * **_Spacer_**, Abstandshalter (_Space_ bedeutet leerer Raum, deshalb heißt sowohl das Weltall als auch die Leertaste _Space_), kann beliebigen Abstand zwischen Komponenten erzeugen, aber nur nutzen, wenn wirklich nötig, die Komponenten sind so gebaut, dass sie unter und nebeneinander gut aussehen und zu viele eigene Abstände nicht nötig sein sollten
